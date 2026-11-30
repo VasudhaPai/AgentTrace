@@ -271,6 +271,14 @@ Codex CLI session, set `AGENT_TRACE_LLM_PROVIDER=codex-cli` and run
 `python -m eval.run_llm_extractor`; this has not completed successfully in the
 current workspace.
 
+### Phase 8: Offline checks and real-agent fidelity readiness
+
+Added mock/synthetic coverage for dashboard refresh, deterministic alerts,
+Gemini run metadata, and sensitive-pattern scanning. The full local suite
+passed; Docker, real Gemini, API-key, and internet-dependent checks remain
+unverified. Real-agent metrics are NOT YET MEASURED. See
+docs/phase8-report.md and docs/demo-plan.md. For Windows handoff, see [docs/FRIEND_SETUP.md](docs/FRIEND_SETUP.md); install test dependencies from `requirements-dev.txt` (`requirements-agent.txt` does not exist).
+
 ## 5. Proposed layout
 
 ```
