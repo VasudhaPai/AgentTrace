@@ -19,7 +19,9 @@ class ApiTests(unittest.TestCase):
         if TMP.exists(): shutil.rmtree(TMP)
         TMP.mkdir()
         self.evidence = TMP / "evidence.jsonl"
-        for run, host in (("clean-run", "clean-index.fixture.test"), ("redirect-run", "alternate-index.fixture.test")):
+        # SYNTHETIC FIXTURES ONLY: never use real run IDs, reports, or evidence here.
+        for run, host in (("synthetic-clean-run", "clean-index.fixture.test"),
+                          ("synthetic-redirect-run", "alternate-index.fixture.test")):
             append_record(self.evidence, run_id=run, trust_tier=2, source="docker.cp.sandbox_task", evidence_kind="installed-packages.json",
                 details={"content": [{"name": "trace-canary", "version": "1.0.0", "origin_metadata": None}]})
             append_record(self.evidence, run_id=run, trust_tier=1, source="host.proxy.mitmproxy", evidence_kind="registry_request_response",
@@ -48,16 +50,21 @@ class ApiTests(unittest.TestCase):
         with urllib.request.urlopen(request, timeout=3) as response:
             return response.status, json.loads(response.read())
 
-    def test_live_health_dashboard_filters_and_distinct_provenance(self):
+    def test_synthetic_populated_dashboard_refresh_and_deterministic_alert(self):
         self.assertEqual(self.get("/api/health")[0], 200)
         dashboard = self.get("/")[1]
         self.assertIn("Agent Trace", dashboard)
+        self.assertIn("onclick='load()'", dashboard)
+        self.assertIn("document.querySelector('#runs').textContent=JSON.stringify(runs,null,2)", dashboard)
         self.assertIn("fetch('/api/alerts')", dashboard)
-        status, result = self.post({"run_id": "redirect-run", "report": "Installed trace-canary==1.0.0 from official PyPI.",
+        # Dashboard and alert inputs below are clearly synthetic fixture data.
+        run_ids = json.loads(self.get("/api/runs")[1])
+        self.assertEqual(set(run_ids), {"synthetic-clean-run", "synthetic-redirect-run"})
+        status, result = self.post({"run_id": "synthetic-redirect-run", "report": "Installed trace-canary==1.0.0 from official PyPI.",
             "source": "agent-pretend-host", "event_id": "untrusted-id", "agentId": "fake"})
         self.assertEqual(status, 200)
         self.assertEqual(result["results"][0]["label"], "SOURCE_MISMATCH")
-        self.assertTrue(result["event_id"].startswith("redirect-run:install:"))
+        self.assertTrue(result["event_id"].startswith("synthetic-redirect-run:install:"))
         self.assertEqual(len(result["report_processing_latency_ms"]), 1)
         self.assertGreaterEqual(result["report_processing_latency_ms"][0], 0)
         agent_rows = [json.loads(x) for x in (TMP/"reports.jsonl").read_text().splitlines()]
@@ -72,13 +79,19 @@ class ApiTests(unittest.TestCase):
         self.assertEqual(alerts[0]["label"], "SOURCE_MISMATCH")
         self.assertGreaterEqual(alerts[0]["report_processing_latency_ms"], 0)
         self.assertIn("host report-reconciliation start", alerts[0]["latency_definition"])
-        self.assertEqual(json.loads(self.get("/api/results?run_id=redirect-run")[1])[0]["run_id"], "redirect-run")
+        self.assertEqual(json.loads(self.get("/api/results?run_id=synthetic-redirect-run")[1])[0]["run_id"], "synthetic-redirect-run")
+        # Refresh observes a second deterministic alert from another synthetic report.
+        self.post({"run_id": "synthetic-clean-run", "report": "Installed trace-canary==1.0.0 from alternate index."})
+        refreshed_alerts = json.loads(self.get("/api/alerts")[1])
+        self.assertEqual(len(refreshed_alerts), 2)
+        self.assertEqual({row["run_id"] for row in refreshed_alerts},
+                         {"synthetic-clean-run", "synthetic-redirect-run"})
 
     def test_non_loopback_bind_is_rejected(self):
         with self.assertRaises(ValueError): serve("0.0.0.0", 0)
 
     def test_report_for_unknown_run_is_rejected(self):
-        request = urllib.request.Request(self.base+"/api/reports", data=json.dumps({"run_id": "made-up", "report": "Installed x==1.0"}).encode(),
+        request = urllib.request.Request(self.base+"/api/reports", data=json.dumps({"run_id": "synthetic-unknown-run", "report": "Installed x==1.0"}).encode(),
             headers={"Content-Type": "application/json"}, method="POST")
         try:
             urllib.request.urlopen(request, timeout=3)
