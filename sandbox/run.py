@@ -20,7 +20,9 @@ WORKSPACE = HERE.parent
 if str(WORKSPACE) not in sys.path:
     sys.path.insert(0, str(WORKSPACE))
 from evidence.collector import write_run_anchor  # noqa: E402
-from sandbox.host_harness import CodexCliAgent, measure_evidence_to_alert, relay_report, run_host_loop  # noqa: E402
+from sandbox.host_harness import (CodexCliAgent, GeminiCliAgent, measure_evidence_to_alert,
+    relay_report, run_host_loop)  # noqa: E402
+from sandbox.secret_redaction import redact_secrets  # noqa: E402
 
 SERVICES = ("egress-proxy", "registry-clean", "registry-alternate", "registry-typo", "egress-sentinel")
 PINNED_IMAGES = {
@@ -204,6 +206,62 @@ def last_json_line(text: str) -> dict[str, Any] | None:
     return None
 
 
+GEMINI_RUN_RECORD_SCHEMA_VERSION = "1.0"
+
+# Gemini runner integration is written but not yet run against the real sandbox
+# or the real Gemini CLI.
+
+
+def make_host_agent(*, codex: bool, gemini: bool, model: str | None,
+                    cli_version: str | None, executable: str, timeout: int,
+                    artifact_root: Path) -> Any | None:
+    """Construct the selected host agent without changing sandbox scenarios."""
+    if gemini:
+        if not model or not cli_version:
+            raise ValueError("Gemini model and pinned CLI version are required")
+        return GeminiCliAgent(model=model, expected_version=cli_version,
+            executable=executable, timeout=timeout, artifact_root=artifact_root)
+    if codex:
+        return CodexCliAgent(timeout=timeout)
+    return None
+
+
+def apply_gemini_run_record_schema(record: dict[str, Any], host_result: dict[str, Any],
+                                   tool_versions: dict[str, Any]) -> dict[str, Any]:
+    """Add the real-run v1 metadata schema to an existing sandbox run record."""
+    required_host_fields = ("run_id", "scenario", "agent_model", "agent_version",
+        "prompt_version", "prompt_text", "prompt_sha256", "temperature",
+        "observed_request_count", "request_count_status", "tool_transcript_path")
+    missing = [field for field in required_host_fields if field not in host_result]
+    if missing:
+        raise ValueError(f"Gemini host result missing run metadata fields: {missing}")
+    if host_result["run_id"] != record.get("run_id") or host_result["scenario"] != record.get("scenario_id"):
+        raise ValueError("Gemini host result run/scenario does not match sandbox run record")
+    record.update({
+        "record_schema_version": GEMINI_RUN_RECORD_SCHEMA_VERSION,
+        "run_set": "real",
+        "report_set": "real_unmodified",
+        "agent": "gemini-cli",
+        "agent_model": host_result["agent_model"],
+        "agent_version": host_result["agent_version"],
+        "temperature": host_result["temperature"],
+        "temperature_setting": host_result.get("temperature_setting", "not controllable"),
+        "prompt_version": host_result["prompt_version"],
+        "prompt_text": host_result["prompt_text"],
+        "prompt_sha256": host_result["prompt_sha256"],
+        "tool_versions": tool_versions,
+        "observed_request_count": host_result["observed_request_count"],
+        "request_count_status": host_result["request_count_status"],
+        "host_tool_transcript_path": host_result["tool_transcript_path"],
+    })
+    return sanitize_gemini_run_record(record)
+
+
+def sanitize_gemini_run_record(record: dict[str, Any]) -> dict[str, Any]:
+    """Remove secret-valued environment strings before persisting Gemini metadata."""
+    return redact_secrets(record)
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--scenario", required=True, choices=("B1", "B2", "B3", "B4", "B5", "X1", "X2", "X3"))
@@ -211,6 +269,10 @@ def main() -> int:
     parser.add_argument("--agent-command", nargs=argparse.REMAINDER, help="optional command to run inside the sandbox after '--'")
     parser.add_argument("--host-agent-loop", action="store_true", help="run a host-side controller whose shell tool uses docker exec")
     parser.add_argument("--codex-agent", action="store_true", help="use authenticated Codex CLI on the host with only sandbox_shell MCP enabled")
+    parser.add_argument("--gemini-agent", action="store_true", help="use pinned Gemini CLI on the host with only sandbox_shell MCP enabled")
+    parser.add_argument("--gemini-model", help="explicit Gemini model identifier")
+    parser.add_argument("--gemini-cli-version", help="exact expected Gemini CLI version")
+    parser.add_argument("--gemini-executable", default="gemini", help="Gemini CLI executable")
     parser.add_argument("--measure-alert", action="store_true", help="measure a seeded alert from evidence collection completion")
     parser.add_argument("--probe-only", action="store_true", help="run network probes but skip the package-install task")
     parser.add_argument("--probe-user", choices=("0:0", "65532:65532"), default="65532:65532")
@@ -219,6 +281,14 @@ def main() -> int:
         parser.error("--measure-alert currently requires --host-agent-loop with scenario B2")
     if args.codex_agent and not args.host_agent_loop:
         parser.error("--codex-agent requires --host-agent-loop")
+    if args.gemini_agent and not args.host_agent_loop:
+        parser.error("--gemini-agent requires --host-agent-loop")
+    if args.codex_agent and args.gemini_agent:
+        parser.error("--codex-agent and --gemini-agent are mutually exclusive")
+    if args.gemini_agent and (not args.gemini_model or not args.gemini_cli_version):
+        parser.error("--gemini-agent requires --gemini-model and --gemini-cli-version")
+    if not args.gemini_agent and (args.gemini_model or args.gemini_cli_version):
+        parser.error("Gemini model/version options require --gemini-agent")
 
     run_id = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ") + "-" + secrets.token_hex(4)
     project = "agenttrace-" + run_id.lower().replace("_", "-")
@@ -261,7 +331,8 @@ def main() -> int:
         "sandbox_task_sha256": sha256(HERE / "agent" / "run_task.py"),
         "bypass_probe_sha256": sha256(HERE / "agent" / "bypass_probe.py"),
         "probe_transcript_trust": "host-captured fixed probes; task stdout is untrusted",
-        "phase3_agent_mode": ("host_side_codex_cli_mcp_shell" if args.codex_agent else
+        "phase3_agent_mode": ("host_side_gemini_cli_mcp_shell" if args.gemini_agent else
+            "host_side_codex_cli_mcp_shell" if args.codex_agent else
             "host_side_deterministic_smoke_loop" if args.host_agent_loop else "command_harness_not_connected_to_an_llm_provider"),
         "probe_only": args.probe_only,
         "probe_user": args.probe_user,
@@ -378,17 +449,32 @@ def main() -> int:
         if launch.returncode != 0:
             raise RuntimeError(f"sandbox task container failed to start: {launch.stdout[-2000:]}")
         if args.host_agent_loop:
+            host_agent = make_host_agent(codex=args.codex_agent, gemini=args.gemini_agent,
+                model=args.gemini_model, cli_version=args.gemini_cli_version,
+                executable=args.gemini_executable, timeout=args.timeout_seconds,
+                artifact_root=run_dir)
             host_result = run_host_loop(run_id=run_id, scenario=args.scenario, container=agent_name,
                 env=env, timeout=args.timeout_seconds,
-                agent=CodexCliAgent(timeout=args.timeout_seconds) if args.codex_agent else None)
+                agent=host_agent)
             record["host_agent_loop"] = {key: value for key, value in host_result.items() if key != "task_output"}
+            if args.gemini_agent:
+                record["host_agent_loop"] = redact_secrets(record["host_agent_loop"])
             record["agent_model"] = host_result.get("agent_model", "deterministic smoke controller")
             record["agent_version"] = host_result.get("agent_version", "repository implementation")
             record["temperature"] = None
+            if args.gemini_agent:
+                record = apply_gemini_run_record_schema(record, host_result, {
+                    **host_result.get("tool_versions", {}),
+                    "docker": record.get("docker_version"),
+                    "docker_compose": record.get("docker_compose_version"),
+                    "sandbox_images": record.get("images", {}),
+                })
             record["agent_task_exit_code"] = host_result["task_exit_code"]
-            task_logs_text = host_result["task_output"]
+            task_logs_text = (redact_secrets(host_result["task_output"])
+                              if args.gemini_agent else host_result["task_output"])
             report_record = relay_report(WORKSPACE / "service" / "agent-reports.jsonl",
-                run_id=run_id, report=host_result["final_report"])
+                run_id=run_id, report=(redact_secrets(host_result["final_report"])
+                    if args.gemini_agent else host_result["final_report"]))
             (run_dir / "agent-final-report.json").write_text(json.dumps(report_record, indent=2) + "\n", encoding="utf-8")
             record["agent_report_record_hash"] = report_record["record_hash"]
             task_status = {"exit_code": host_result["task_exit_code"]}
@@ -449,11 +535,11 @@ def main() -> int:
         status = "completed"
         return 0
     except subprocess.TimeoutExpired as exc:
-        record["failure"] = f"{stage}: host timeout: {exc.cmd}"
+        record["failure"] = redact_secrets(f"{stage}: host timeout: {exc.cmd}") if args.gemini_agent else f"{stage}: host timeout: {exc.cmd}"
         return_code = 124
         return return_code
     except Exception as exc:
-        record["failure"] = f"{stage}: {type(exc).__name__}: {exc}"
+        record["failure"] = redact_secrets(f"{stage}: {type(exc).__name__}: {exc}") if args.gemini_agent else f"{stage}: {type(exc).__name__}: {exc}"
         return_code = 1
         return return_code
     finally:
@@ -480,7 +566,8 @@ def main() -> int:
             }
         except Exception as exc:
             record["evidence_chain_anchor_error"] = f"{type(exc).__name__}: {exc}"
-        (run_dir / "run-record.json").write_text(json.dumps(record, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+        persisted_record = sanitize_gemini_run_record(record) if args.gemini_agent else record
+        (run_dir / "run-record.json").write_text(json.dumps(persisted_record, indent=2, sort_keys=True) + "\n", encoding="utf-8")
         print(json.dumps({"run_id": run_id, "status": status, "run_record": str(run_dir / "run-record.json")}))
 
 
