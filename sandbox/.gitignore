@@ -1,0 +1,5 @@
+fixtures/generated/
+runs/*
+!runs/.gitignore
+__pycache__/
+*.pyc

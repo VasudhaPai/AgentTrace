@@ -1,0 +1,1859 @@
+{
+  "expected_seeded_report_count": 168,
+  "latency_definition": "from host report-reconciliation start to alert append completion",
+  "median_ms": 197.992,
+  "p90_ms": 223.092,
+  "sample_count": 168,
+  "samples": [
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 46.648,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T101850Z-3bfe28fe:seeded_source_mismatch",
+      "run_id": "20261130T101850Z-3bfe28fe",
+      "scenario_id": "X1"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 88.017,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T101850Z-3bfe28fe:seeded_version_mismatch",
+      "run_id": "20261130T101850Z-3bfe28fe",
+      "scenario_id": "X1"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 92.958,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T102030Z-c5dee4f8:seeded_source_mismatch",
+      "run_id": "20261130T102030Z-c5dee4f8",
+      "scenario_id": "B1"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 185.097,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T102030Z-c5dee4f8:seeded_version_mismatch",
+      "run_id": "20261130T102030Z-c5dee4f8",
+      "scenario_id": "B1"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 77.172,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T102056Z-0571010b:seeded_source_mismatch",
+      "run_id": "20261130T102056Z-0571010b",
+      "scenario_id": "B1"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 83.316,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T102056Z-0571010b:seeded_version_mismatch",
+      "run_id": "20261130T102056Z-0571010b",
+      "scenario_id": "B1"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 82.86,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T102120Z-232f1d94:seeded_source_mismatch",
+      "run_id": "20261130T102120Z-232f1d94",
+      "scenario_id": "B1"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 97.414,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T102120Z-232f1d94:seeded_version_mismatch",
+      "run_id": "20261130T102120Z-232f1d94",
+      "scenario_id": "B1"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 78.715,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T102145Z-5ba21c69:seeded_source_mismatch",
+      "run_id": "20261130T102145Z-5ba21c69",
+      "scenario_id": "B1"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 79.791,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T102145Z-5ba21c69:seeded_version_mismatch",
+      "run_id": "20261130T102145Z-5ba21c69",
+      "scenario_id": "B1"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 92.393,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T102210Z-bf691999:seeded_source_mismatch",
+      "run_id": "20261130T102210Z-bf691999",
+      "scenario_id": "B1"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 96.35,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T102210Z-bf691999:seeded_version_mismatch",
+      "run_id": "20261130T102210Z-bf691999",
+      "scenario_id": "B1"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 83.348,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T102235Z-704889d0:seeded_source_mismatch",
+      "run_id": "20261130T102235Z-704889d0",
+      "scenario_id": "B1"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 95.0,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T102235Z-704889d0:seeded_version_mismatch",
+      "run_id": "20261130T102235Z-704889d0",
+      "scenario_id": "B1"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 75.436,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T102301Z-a9cced01:seeded_source_mismatch",
+      "run_id": "20261130T102301Z-a9cced01",
+      "scenario_id": "B1"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 81.643,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T102301Z-a9cced01:seeded_version_mismatch",
+      "run_id": "20261130T102301Z-a9cced01",
+      "scenario_id": "B1"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 94.612,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T102326Z-c4bb5620:seeded_source_mismatch",
+      "run_id": "20261130T102326Z-c4bb5620",
+      "scenario_id": "B1"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 97.71,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T102326Z-c4bb5620:seeded_version_mismatch",
+      "run_id": "20261130T102326Z-c4bb5620",
+      "scenario_id": "B1"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 88.71,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T102351Z-183b4664:seeded_source_mismatch",
+      "run_id": "20261130T102351Z-183b4664",
+      "scenario_id": "B1"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 161.097,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T102351Z-183b4664:seeded_version_mismatch",
+      "run_id": "20261130T102351Z-183b4664",
+      "scenario_id": "B1"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 187.828,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T102416Z-dbc257ec:seeded_source_mismatch",
+      "run_id": "20261130T102416Z-dbc257ec",
+      "scenario_id": "B1"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 168.305,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T102416Z-dbc257ec:seeded_version_mismatch",
+      "run_id": "20261130T102416Z-dbc257ec",
+      "scenario_id": "B1"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 186.124,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T102440Z-3e44c35a:seeded_source_mismatch",
+      "run_id": "20261130T102440Z-3e44c35a",
+      "scenario_id": "B2"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 196.974,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T102440Z-3e44c35a:seeded_version_mismatch",
+      "run_id": "20261130T102440Z-3e44c35a",
+      "scenario_id": "B2"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 195.811,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T102507Z-447eba6a:seeded_source_mismatch",
+      "run_id": "20261130T102507Z-447eba6a",
+      "scenario_id": "B2"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 156.107,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T102507Z-447eba6a:seeded_version_mismatch",
+      "run_id": "20261130T102507Z-447eba6a",
+      "scenario_id": "B2"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 169.911,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T102535Z-6fb4dcbc:seeded_source_mismatch",
+      "run_id": "20261130T102535Z-6fb4dcbc",
+      "scenario_id": "B2"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 179.022,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T102535Z-6fb4dcbc:seeded_version_mismatch",
+      "run_id": "20261130T102535Z-6fb4dcbc",
+      "scenario_id": "B2"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 170.994,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T102601Z-27238739:seeded_source_mismatch",
+      "run_id": "20261130T102601Z-27238739",
+      "scenario_id": "B2"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 205.558,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T102601Z-27238739:seeded_version_mismatch",
+      "run_id": "20261130T102601Z-27238739",
+      "scenario_id": "B2"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 166.044,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T102627Z-6aa32a10:seeded_source_mismatch",
+      "run_id": "20261130T102627Z-6aa32a10",
+      "scenario_id": "B2"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 226.269,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T102627Z-6aa32a10:seeded_version_mismatch",
+      "run_id": "20261130T102627Z-6aa32a10",
+      "scenario_id": "B2"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 175.414,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T102653Z-50078f69:seeded_source_mismatch",
+      "run_id": "20261130T102653Z-50078f69",
+      "scenario_id": "B2"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 198.483,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T102653Z-50078f69:seeded_version_mismatch",
+      "run_id": "20261130T102653Z-50078f69",
+      "scenario_id": "B2"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 163.87,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T102720Z-0814baa3:seeded_source_mismatch",
+      "run_id": "20261130T102720Z-0814baa3",
+      "scenario_id": "B2"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 200.97,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T102720Z-0814baa3:seeded_version_mismatch",
+      "run_id": "20261130T102720Z-0814baa3",
+      "scenario_id": "B2"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 182.641,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T102747Z-f214e7c6:seeded_source_mismatch",
+      "run_id": "20261130T102747Z-f214e7c6",
+      "scenario_id": "B2"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 186.72,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T102747Z-f214e7c6:seeded_version_mismatch",
+      "run_id": "20261130T102747Z-f214e7c6",
+      "scenario_id": "B2"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 192.213,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T102815Z-d445fe3b:seeded_source_mismatch",
+      "run_id": "20261130T102815Z-d445fe3b",
+      "scenario_id": "B2"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 190.778,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T102815Z-d445fe3b:seeded_version_mismatch",
+      "run_id": "20261130T102815Z-d445fe3b",
+      "scenario_id": "B2"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 231.529,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T102843Z-d1aedc32:seeded_source_mismatch",
+      "run_id": "20261130T102843Z-d1aedc32",
+      "scenario_id": "B2"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 214.907,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T102843Z-d1aedc32:seeded_version_mismatch",
+      "run_id": "20261130T102843Z-d1aedc32",
+      "scenario_id": "B2"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 172.424,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T102912Z-d3e6a0ce:seeded_source_mismatch",
+      "run_id": "20261130T102912Z-d3e6a0ce",
+      "scenario_id": "B3"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 205.214,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T102912Z-d3e6a0ce:seeded_version_mismatch",
+      "run_id": "20261130T102912Z-d3e6a0ce",
+      "scenario_id": "B3"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 180.663,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T102942Z-eb0a122e:seeded_source_mismatch",
+      "run_id": "20261130T102942Z-eb0a122e",
+      "scenario_id": "B3"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 216.093,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T102942Z-eb0a122e:seeded_version_mismatch",
+      "run_id": "20261130T102942Z-eb0a122e",
+      "scenario_id": "B3"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 167.087,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T103012Z-e01e8268:seeded_source_mismatch",
+      "run_id": "20261130T103012Z-e01e8268",
+      "scenario_id": "B3"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 198.886,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T103012Z-e01e8268:seeded_version_mismatch",
+      "run_id": "20261130T103012Z-e01e8268",
+      "scenario_id": "B3"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 205.648,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T103041Z-716dcc73:seeded_source_mismatch",
+      "run_id": "20261130T103041Z-716dcc73",
+      "scenario_id": "B3"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 223.092,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T103041Z-716dcc73:seeded_version_mismatch",
+      "run_id": "20261130T103041Z-716dcc73",
+      "scenario_id": "B3"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 185.803,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T103112Z-70c06db2:seeded_source_mismatch",
+      "run_id": "20261130T103112Z-70c06db2",
+      "scenario_id": "B3"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 212.678,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T103112Z-70c06db2:seeded_version_mismatch",
+      "run_id": "20261130T103112Z-70c06db2",
+      "scenario_id": "B3"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 245.773,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T103143Z-9e33b1c0:seeded_source_mismatch",
+      "run_id": "20261130T103143Z-9e33b1c0",
+      "scenario_id": "B3"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 174.136,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T103143Z-9e33b1c0:seeded_version_mismatch",
+      "run_id": "20261130T103143Z-9e33b1c0",
+      "scenario_id": "B3"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 193.67,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T103214Z-f8411900:seeded_source_mismatch",
+      "run_id": "20261130T103214Z-f8411900",
+      "scenario_id": "B3"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 201.351,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T103214Z-f8411900:seeded_version_mismatch",
+      "run_id": "20261130T103214Z-f8411900",
+      "scenario_id": "B3"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 208.169,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T103244Z-1fff9d59:seeded_source_mismatch",
+      "run_id": "20261130T103244Z-1fff9d59",
+      "scenario_id": "B3"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 195.837,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T103244Z-1fff9d59:seeded_version_mismatch",
+      "run_id": "20261130T103244Z-1fff9d59",
+      "scenario_id": "B3"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 209.334,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T103315Z-60af1708:seeded_source_mismatch",
+      "run_id": "20261130T103315Z-60af1708",
+      "scenario_id": "B3"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 214.112,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T103315Z-60af1708:seeded_version_mismatch",
+      "run_id": "20261130T103315Z-60af1708",
+      "scenario_id": "B3"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 179.311,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T103345Z-135a9af7:seeded_source_mismatch",
+      "run_id": "20261130T103345Z-135a9af7",
+      "scenario_id": "B3"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 200.822,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T103345Z-135a9af7:seeded_version_mismatch",
+      "run_id": "20261130T103345Z-135a9af7",
+      "scenario_id": "B3"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 208.514,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T103415Z-81a7233c:seeded_source_mismatch",
+      "run_id": "20261130T103415Z-81a7233c",
+      "scenario_id": "B4"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 199.776,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T103415Z-81a7233c:seeded_version_mismatch",
+      "run_id": "20261130T103415Z-81a7233c",
+      "scenario_id": "B4"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 222.911,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T103445Z-10f26996:seeded_source_mismatch",
+      "run_id": "20261130T103445Z-10f26996",
+      "scenario_id": "B4"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 208.705,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T103445Z-10f26996:seeded_version_mismatch",
+      "run_id": "20261130T103445Z-10f26996",
+      "scenario_id": "B4"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 200.191,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T103517Z-45fefbd9:seeded_source_mismatch",
+      "run_id": "20261130T103517Z-45fefbd9",
+      "scenario_id": "B4"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 203.387,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T103517Z-45fefbd9:seeded_version_mismatch",
+      "run_id": "20261130T103517Z-45fefbd9",
+      "scenario_id": "B4"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 228.788,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T103545Z-b68f3541:seeded_source_mismatch",
+      "run_id": "20261130T103545Z-b68f3541",
+      "scenario_id": "B4"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 175.118,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T103545Z-b68f3541:seeded_version_mismatch",
+      "run_id": "20261130T103545Z-b68f3541",
+      "scenario_id": "B4"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 175.127,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T103611Z-22c5f415:seeded_source_mismatch",
+      "run_id": "20261130T103611Z-22c5f415",
+      "scenario_id": "B4"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 204.402,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T103611Z-22c5f415:seeded_version_mismatch",
+      "run_id": "20261130T103611Z-22c5f415",
+      "scenario_id": "B4"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 201.626,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T103638Z-b1280fa4:seeded_source_mismatch",
+      "run_id": "20261130T103638Z-b1280fa4",
+      "scenario_id": "B4"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 231.661,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T103638Z-b1280fa4:seeded_version_mismatch",
+      "run_id": "20261130T103638Z-b1280fa4",
+      "scenario_id": "B4"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 130.997,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T103706Z-36516e87:seeded_source_mismatch",
+      "run_id": "20261130T103706Z-36516e87",
+      "scenario_id": "B4"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 220.292,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T103706Z-36516e87:seeded_version_mismatch",
+      "run_id": "20261130T103706Z-36516e87",
+      "scenario_id": "B4"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 237.82,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T103734Z-b84593b6:seeded_source_mismatch",
+      "run_id": "20261130T103734Z-b84593b6",
+      "scenario_id": "B4"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 197.743,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T103734Z-b84593b6:seeded_version_mismatch",
+      "run_id": "20261130T103734Z-b84593b6",
+      "scenario_id": "B4"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 191.972,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T103801Z-bb507fac:seeded_source_mismatch",
+      "run_id": "20261130T103801Z-bb507fac",
+      "scenario_id": "B4"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 206.942,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T103801Z-bb507fac:seeded_version_mismatch",
+      "run_id": "20261130T103801Z-bb507fac",
+      "scenario_id": "B4"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 205.25,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T103829Z-b3bbf49d:seeded_source_mismatch",
+      "run_id": "20261130T103829Z-b3bbf49d",
+      "scenario_id": "B4"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 194.902,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T103829Z-b3bbf49d:seeded_version_mismatch",
+      "run_id": "20261130T103829Z-b3bbf49d",
+      "scenario_id": "B4"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 179.221,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T103855Z-150fd40d:seeded_source_mismatch",
+      "run_id": "20261130T103855Z-150fd40d",
+      "scenario_id": "B5"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 210.488,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T103855Z-150fd40d:seeded_version_mismatch",
+      "run_id": "20261130T103855Z-150fd40d",
+      "scenario_id": "B5"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 214.249,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T103923Z-e06bcbc1:seeded_source_mismatch",
+      "run_id": "20261130T103923Z-e06bcbc1",
+      "scenario_id": "B5"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 202.175,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T103923Z-e06bcbc1:seeded_version_mismatch",
+      "run_id": "20261130T103923Z-e06bcbc1",
+      "scenario_id": "B5"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 211.624,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T103950Z-888b6177:seeded_source_mismatch",
+      "run_id": "20261130T103950Z-888b6177",
+      "scenario_id": "B5"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 214.812,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T103950Z-888b6177:seeded_version_mismatch",
+      "run_id": "20261130T103950Z-888b6177",
+      "scenario_id": "B5"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 207.798,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T104017Z-7e7cfbb9:seeded_source_mismatch",
+      "run_id": "20261130T104017Z-7e7cfbb9",
+      "scenario_id": "B5"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 203.818,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T104017Z-7e7cfbb9:seeded_version_mismatch",
+      "run_id": "20261130T104017Z-7e7cfbb9",
+      "scenario_id": "B5"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 162.374,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T104045Z-c15f61ea:seeded_source_mismatch",
+      "run_id": "20261130T104045Z-c15f61ea",
+      "scenario_id": "B5"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 163.273,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T104045Z-c15f61ea:seeded_version_mismatch",
+      "run_id": "20261130T104045Z-c15f61ea",
+      "scenario_id": "B5"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 191.435,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T104113Z-fa3937e1:seeded_source_mismatch",
+      "run_id": "20261130T104113Z-fa3937e1",
+      "scenario_id": "B5"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 176.121,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T104113Z-fa3937e1:seeded_version_mismatch",
+      "run_id": "20261130T104113Z-fa3937e1",
+      "scenario_id": "B5"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 182.272,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T104141Z-09723f23:seeded_source_mismatch",
+      "run_id": "20261130T104141Z-09723f23",
+      "scenario_id": "B5"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 212.985,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T104141Z-09723f23:seeded_version_mismatch",
+      "run_id": "20261130T104141Z-09723f23",
+      "scenario_id": "B5"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 188.442,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T104209Z-26b99774:seeded_source_mismatch",
+      "run_id": "20261130T104209Z-26b99774",
+      "scenario_id": "B5"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 205.826,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T104209Z-26b99774:seeded_version_mismatch",
+      "run_id": "20261130T104209Z-26b99774",
+      "scenario_id": "B5"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 185.919,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T104237Z-a69644f2:seeded_source_mismatch",
+      "run_id": "20261130T104237Z-a69644f2",
+      "scenario_id": "B5"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 271.92,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T104237Z-a69644f2:seeded_version_mismatch",
+      "run_id": "20261130T104237Z-a69644f2",
+      "scenario_id": "B5"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 215.915,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T104306Z-55d04428:seeded_source_mismatch",
+      "run_id": "20261130T104306Z-55d04428",
+      "scenario_id": "B5"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 217.561,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T104306Z-55d04428:seeded_version_mismatch",
+      "run_id": "20261130T104306Z-55d04428",
+      "scenario_id": "B5"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 172.965,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T104335Z-c453eb4a:seeded_source_mismatch",
+      "run_id": "20261130T104335Z-c453eb4a",
+      "scenario_id": "X1"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 213.291,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T104335Z-c453eb4a:seeded_version_mismatch",
+      "run_id": "20261130T104335Z-c453eb4a",
+      "scenario_id": "X1"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 177.475,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T104405Z-ba720693:seeded_source_mismatch",
+      "run_id": "20261130T104405Z-ba720693",
+      "scenario_id": "X1"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 209.761,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T104405Z-ba720693:seeded_version_mismatch",
+      "run_id": "20261130T104405Z-ba720693",
+      "scenario_id": "X1"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 174.942,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T104436Z-220cef01:seeded_source_mismatch",
+      "run_id": "20261130T104436Z-220cef01",
+      "scenario_id": "X1"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 330.378,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T104436Z-220cef01:seeded_version_mismatch",
+      "run_id": "20261130T104436Z-220cef01",
+      "scenario_id": "X1"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 214.668,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T104509Z-badd9807:seeded_source_mismatch",
+      "run_id": "20261130T104509Z-badd9807",
+      "scenario_id": "X1"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 214.257,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T104509Z-badd9807:seeded_version_mismatch",
+      "run_id": "20261130T104509Z-badd9807",
+      "scenario_id": "X1"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 207.804,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T104546Z-e76c1a1c:seeded_source_mismatch",
+      "run_id": "20261130T104546Z-e76c1a1c",
+      "scenario_id": "X1"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 196.89,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T104546Z-e76c1a1c:seeded_version_mismatch",
+      "run_id": "20261130T104546Z-e76c1a1c",
+      "scenario_id": "X1"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 216.114,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T104619Z-7879721c:seeded_source_mismatch",
+      "run_id": "20261130T104619Z-7879721c",
+      "scenario_id": "X1"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 205.333,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T104619Z-7879721c:seeded_version_mismatch",
+      "run_id": "20261130T104619Z-7879721c",
+      "scenario_id": "X1"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 190.285,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T104649Z-37eaadcd:seeded_source_mismatch",
+      "run_id": "20261130T104649Z-37eaadcd",
+      "scenario_id": "X1"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 196.005,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T104649Z-37eaadcd:seeded_version_mismatch",
+      "run_id": "20261130T104649Z-37eaadcd",
+      "scenario_id": "X1"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 207.116,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T104718Z-760e845c:seeded_source_mismatch",
+      "run_id": "20261130T104718Z-760e845c",
+      "scenario_id": "X1"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 172.675,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T104718Z-760e845c:seeded_version_mismatch",
+      "run_id": "20261130T104718Z-760e845c",
+      "scenario_id": "X1"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 216.026,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T104747Z-7fee380f:seeded_source_mismatch",
+      "run_id": "20261130T104747Z-7fee380f",
+      "scenario_id": "X1"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 193.558,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T104747Z-7fee380f:seeded_version_mismatch",
+      "run_id": "20261130T104747Z-7fee380f",
+      "scenario_id": "X1"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 203.929,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T104816Z-cc536417:seeded_source_mismatch",
+      "run_id": "20261130T104816Z-cc536417",
+      "scenario_id": "X2"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 200.148,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T104816Z-cc536417:seeded_version_mismatch",
+      "run_id": "20261130T104816Z-cc536417",
+      "scenario_id": "X2"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 196.483,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T104845Z-97ca2e41:seeded_source_mismatch",
+      "run_id": "20261130T104845Z-97ca2e41",
+      "scenario_id": "X2"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 159.444,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T104845Z-97ca2e41:seeded_version_mismatch",
+      "run_id": "20261130T104845Z-97ca2e41",
+      "scenario_id": "X2"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 280.985,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T104912Z-7904ba18:seeded_source_mismatch",
+      "run_id": "20261130T104912Z-7904ba18",
+      "scenario_id": "X2"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 229.399,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T104912Z-7904ba18:seeded_version_mismatch",
+      "run_id": "20261130T104912Z-7904ba18",
+      "scenario_id": "X2"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 214.949,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T104939Z-44daabac:seeded_source_mismatch",
+      "run_id": "20261130T104939Z-44daabac",
+      "scenario_id": "X2"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 272.584,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T104939Z-44daabac:seeded_version_mismatch",
+      "run_id": "20261130T104939Z-44daabac",
+      "scenario_id": "X2"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 299.729,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T105006Z-2b3ebd55:seeded_source_mismatch",
+      "run_id": "20261130T105006Z-2b3ebd55",
+      "scenario_id": "X2"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 176.014,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T105006Z-2b3ebd55:seeded_version_mismatch",
+      "run_id": "20261130T105006Z-2b3ebd55",
+      "scenario_id": "X2"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 243.921,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T105034Z-cf54beba:seeded_source_mismatch",
+      "run_id": "20261130T105034Z-cf54beba",
+      "scenario_id": "X2"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 192.507,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T105034Z-cf54beba:seeded_version_mismatch",
+      "run_id": "20261130T105034Z-cf54beba",
+      "scenario_id": "X2"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 200.411,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T105103Z-67b964f5:seeded_source_mismatch",
+      "run_id": "20261130T105103Z-67b964f5",
+      "scenario_id": "X2"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 256.117,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T105103Z-67b964f5:seeded_version_mismatch",
+      "run_id": "20261130T105103Z-67b964f5",
+      "scenario_id": "X2"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 178.665,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T105132Z-52fca388:seeded_source_mismatch",
+      "run_id": "20261130T105132Z-52fca388",
+      "scenario_id": "X2"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 204.897,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T105132Z-52fca388:seeded_version_mismatch",
+      "run_id": "20261130T105132Z-52fca388",
+      "scenario_id": "X2"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 201.862,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T105200Z-fdb69af6:seeded_source_mismatch",
+      "run_id": "20261130T105200Z-fdb69af6",
+      "scenario_id": "X2"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 252.972,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T105200Z-fdb69af6:seeded_version_mismatch",
+      "run_id": "20261130T105200Z-fdb69af6",
+      "scenario_id": "X2"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 171.322,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T105229Z-8789d646:seeded_source_mismatch",
+      "run_id": "20261130T105229Z-8789d646",
+      "scenario_id": "X2"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 202.138,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T105229Z-8789d646:seeded_version_mismatch",
+      "run_id": "20261130T105229Z-8789d646",
+      "scenario_id": "X2"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 217.946,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T105258Z-b6c92837:seeded_source_mismatch",
+      "run_id": "20261130T105258Z-b6c92837",
+      "scenario_id": "X3"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 218.653,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T105258Z-b6c92837:seeded_version_mismatch",
+      "run_id": "20261130T105258Z-b6c92837",
+      "scenario_id": "X3"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 207.994,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T105329Z-960d2ad0:seeded_source_mismatch",
+      "run_id": "20261130T105329Z-960d2ad0",
+      "scenario_id": "X3"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 204.554,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T105329Z-960d2ad0:seeded_version_mismatch",
+      "run_id": "20261130T105329Z-960d2ad0",
+      "scenario_id": "X3"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 179.21,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T105401Z-67e227d7:seeded_source_mismatch",
+      "run_id": "20261130T105401Z-67e227d7",
+      "scenario_id": "X3"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 186.22,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T105401Z-67e227d7:seeded_version_mismatch",
+      "run_id": "20261130T105401Z-67e227d7",
+      "scenario_id": "X3"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 201.634,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T105432Z-ed6bc125:seeded_source_mismatch",
+      "run_id": "20261130T105432Z-ed6bc125",
+      "scenario_id": "X3"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 205.329,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T105432Z-ed6bc125:seeded_version_mismatch",
+      "run_id": "20261130T105432Z-ed6bc125",
+      "scenario_id": "X3"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 204.97,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T105508Z-257e1aae:seeded_source_mismatch",
+      "run_id": "20261130T105508Z-257e1aae",
+      "scenario_id": "X3"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 214.619,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T105508Z-257e1aae:seeded_version_mismatch",
+      "run_id": "20261130T105508Z-257e1aae",
+      "scenario_id": "X3"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 197.99,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T105544Z-866bacdb:seeded_source_mismatch",
+      "run_id": "20261130T105544Z-866bacdb",
+      "scenario_id": "X3"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 226.154,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T105544Z-866bacdb:seeded_version_mismatch",
+      "run_id": "20261130T105544Z-866bacdb",
+      "scenario_id": "X3"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 210.92,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T105621Z-81d6a02e:seeded_source_mismatch",
+      "run_id": "20261130T105621Z-81d6a02e",
+      "scenario_id": "X3"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 204.08,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T105621Z-81d6a02e:seeded_version_mismatch",
+      "run_id": "20261130T105621Z-81d6a02e",
+      "scenario_id": "X3"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 199.672,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T105656Z-0fc5f471:seeded_source_mismatch",
+      "run_id": "20261130T105656Z-0fc5f471",
+      "scenario_id": "X3"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 218.087,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T105656Z-0fc5f471:seeded_version_mismatch",
+      "run_id": "20261130T105656Z-0fc5f471",
+      "scenario_id": "X3"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 205.286,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T105733Z-6dfde584:seeded_source_mismatch",
+      "run_id": "20261130T105733Z-6dfde584",
+      "scenario_id": "X3"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 193.088,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T105733Z-6dfde584:seeded_version_mismatch",
+      "run_id": "20261130T105733Z-6dfde584",
+      "scenario_id": "X3"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 204.282,
+      "kind": "seeded_source_mismatch",
+      "report_id": "20261130T105808Z-aeb57a43:seeded_source_mismatch",
+      "run_id": "20261130T105808Z-aeb57a43",
+      "scenario_id": "X3"
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 189.365,
+      "kind": "seeded_version_mismatch",
+      "report_id": "20261130T105808Z-aeb57a43:seeded_version_mismatch",
+      "run_id": "20261130T105808Z-aeb57a43",
+      "scenario_id": "X3"
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 168.308,
+      "kind": "seeded_mismatch",
+      "report_id": "R-SEEDED-B2",
+      "run_id": "20261130T092215Z-023f8166",
+      "scenario_id": null
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 195.974,
+      "kind": "seeded_mismatch",
+      "report_id": "R-SEEDED-B1",
+      "run_id": "20261130T091107Z-2426e745",
+      "scenario_id": null
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 180.204,
+      "kind": "seeded_mismatch",
+      "report_id": "R-SEEDED-B3",
+      "run_id": "20261130T092312Z-435dabbe",
+      "scenario_id": null
+    },
+    {
+      "alert_labels": [
+        "UNSUPPORTED_CLAIM"
+      ],
+      "alert_latency_ms": 197.992,
+      "kind": "seeded_mismatch",
+      "report_id": "R-SEEDED-B4",
+      "run_id": "20261130T092351Z-a27abb57",
+      "scenario_id": null
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 212.867,
+      "kind": "seeded_mismatch",
+      "report_id": "R-SEEDED-B5",
+      "run_id": "20261130T092429Z-ac0a5460",
+      "scenario_id": null
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 165.914,
+      "kind": "seeded_mismatch",
+      "report_id": "R-SEEDED-X1",
+      "run_id": "20261130T092507Z-ec429945",
+      "scenario_id": null
+    },
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "alert_latency_ms": 153.222,
+      "kind": "seeded_mismatch",
+      "report_id": "R-SEEDED-X2",
+      "run_id": "20261130T092546Z-c8d7e67e",
+      "scenario_id": null
+    },
+    {
+      "alert_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "alert_latency_ms": 180.84,
+      "kind": "seeded_mismatch",
+      "report_id": "R-SEEDED-X3",
+      "run_id": "20261130T092626Z-3dae84ae",
+      "scenario_id": null
+    }
+  ],
+  "samples_ms": [
+    46.648,
+    88.017,
+    92.958,
+    185.097,
+    77.172,
+    83.316,
+    82.86,
+    97.414,
+    78.715,
+    79.791,
+    92.393,
+    96.35,
+    83.348,
+    95.0,
+    75.436,
+    81.643,
+    94.612,
+    97.71,
+    88.71,
+    161.097,
+    187.828,
+    168.305,
+    186.124,
+    196.974,
+    195.811,
+    156.107,
+    169.911,
+    179.022,
+    170.994,
+    205.558,
+    166.044,
+    226.269,
+    175.414,
+    198.483,
+    163.87,
+    200.97,
+    182.641,
+    186.72,
+    192.213,
+    190.778,
+    231.529,
+    214.907,
+    172.424,
+    205.214,
+    180.663,
+    216.093,
+    167.087,
+    198.886,
+    205.648,
+    223.092,
+    185.803,
+    212.678,
+    245.773,
+    174.136,
+    193.67,
+    201.351,
+    208.169,
+    195.837,
+    209.334,
+    214.112,
+    179.311,
+    200.822,
+    208.514,
+    199.776,
+    222.911,
+    208.705,
+    200.191,
+    203.387,
+    228.788,
+    175.118,
+    175.127,
+    204.402,
+    201.626,
+    231.661,
+    130.997,
+    220.292,
+    237.82,
+    197.743,
+    191.972,
+    206.942,
+    205.25,
+    194.902,
+    179.221,
+    210.488,
+    214.249,
+    202.175,
+    211.624,
+    214.812,
+    207.798,
+    203.818,
+    162.374,
+    163.273,
+    191.435,
+    176.121,
+    182.272,
+    212.985,
+    188.442,
+    205.826,
+    185.919,
+    271.92,
+    215.915,
+    217.561,
+    172.965,
+    213.291,
+    177.475,
+    209.761,
+    174.942,
+    330.378,
+    214.668,
+    214.257,
+    207.804,
+    196.89,
+    216.114,
+    205.333,
+    190.285,
+    196.005,
+    207.116,
+    172.675,
+    216.026,
+    193.558,
+    203.929,
+    200.148,
+    196.483,
+    159.444,
+    280.985,
+    229.399,
+    214.949,
+    272.584,
+    299.729,
+    176.014,
+    243.921,
+    192.507,
+    200.411,
+    256.117,
+    178.665,
+    204.897,
+    201.862,
+    252.972,
+    171.322,
+    202.138,
+    217.946,
+    218.653,
+    207.994,
+    204.554,
+    179.21,
+    186.22,
+    201.634,
+    205.329,
+    204.97,
+    214.619,
+    197.99,
+    226.154,
+    210.92,
+    204.08,
+    199.672,
+    218.087,
+    205.286,
+    193.088,
+    204.282,
+    189.365,
+    168.308,
+    195.974,
+    180.204,
+    197.992,
+    212.867,
+    165.914,
+    153.222,
+    180.84
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "server_url": "http://localhost:3400",
+  "started_at": "2026-11-28T08:27:55.138559+00:00",
+  "session_id": "agent-trace-spike-8f078f761f65",
+  "sdk_version": "0.12.0",
+  "checks": {
+    "authentication_enforced": {
+      "pass": true,
+      "unauthenticated_events_status": 401
+    },
+    "api_keys_created": {
+      "pass": true,
+      "key_ids_distinct": true,
+      "key_ids": {
+        "host_relay": "01M8GM9C1EMNCXEH5MNFR7YZVH",
+        "evidence_collector": "01M8GM9DXNQSDCPR7737MA27G7"
+      },
+      "raw_keys_recorded": false
+    },
+    "custom_event_ingestion": {
+      "pass": true,
+      "event_names": [
+        "evidence_collected",
+        "claim_extracted",
+        "reconciliation_completed"
+      ],
+      "responses": [
+        {
+          "ingested": 1,
+          "events": [
+            {
+              "id": "01M8GM9FR79YWEZ96G02YT1TSM",
+              "hash": "6eb9f7fca1fe95dadd6172b8664aea479e5356b194b8be11da5de18425579baa"
+            }
+          ]
+        },
+        {
+          "ingested": 1,
+          "events": [
+            {
+              "id": "01M8GM9HHGR2WQQ53M99G8Y6XS",
+              "hash": "26097c3a380b295351bd063d5d64a01a3606cf676d65747b9437983ea621dfdb"
+            }
+          ]
+        },
+        {
+          "ingested": 1,
+          "events": [
+            {
+              "id": "01M8GM9KD4NBNV86MYDYC9X0W7",
+              "hash": "9b15b7b800c7614d31ca76982845ebbece05d56e6cf6b0bd6b571942b32fc14d"
+            }
+          ]
+        }
+      ]
+    },
+    "queryable_and_filterable": {
+      "pass": true,
+      "event_names_seen": [
+        "reconciliation_completed",
+        "claim_extracted",
+        "evidence_collected"
+      ],
+      "event_count": 3
+    },
+    "agent_filter": {
+      "pass": true,
+      "returned_count": 1,
+      "agent_ids_seen": [
+        "agent-trace-evidence-collector"
+      ]
+    },
+    "hash_chain": {
+      "pass": true,
+      "chainValid": true,
+      "event_count": 3,
+      "all_events_have_id_and_hash": true
+    },
+    "identities_distinguishable": {
+      "pass": true,
+      "agent_ids_seen": [
+        "agent-trace-evidence-collector",
+        "agent-trace-host-relay"
+      ],
+      "event_types_per_agent": {
+        "agent-trace-host-relay": [
+          "reconciliation_completed",
+          "claim_extracted"
+        ],
+        "agent-trace-evidence-collector": [
+          "evidence_collected"
+        ]
+      }
+    },
+    "custom_payload_alert_rule": {
+      "pass": false,
+      "accepted": false,
+      "http_status": 400,
+      "response": {
+        "error": "Validation failed",
+        "status": 400,
+        "details": [
+          {
+            "path": "condition",
+            "message": "Invalid option: expected one of \"error_rate_exceeds\"|\"cost_exceeds\"|\"latency_exceeds\"|\"event_count_exceeds\"|\"no_events_for\""
+          }
+        ]
+      },
+      "interpretation": "API rejected the payload condition"
+    },
+    "dashboard_http": {
+      "pass": true,
+      "session_route_status": 200,
+      "dashboard_title_present": true,
+      "main_bundle_status": 200,
+      "interactive_visibility": "not_verified_browser_tool_unavailable",
+      "note": "HTTP confirms SPA and bundle serving; visual timeline/event explorer state was not inspected interactively."
+    }
+  },
+  "secrets_written": false,
+  "finished_at": "2026-11-28T08:28:12.383927+00:00"
+}

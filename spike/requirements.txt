@@ -1,0 +1,4 @@
+# Exact version. Upstream source of truth: agentkitai/agentlens at commit
+# 78fe5eb3bbcc84f0f08f645bf4edd60c4ceef5f1; package metadata there declares
+# agentlensai 0.12.0. Verify that commit/version before changing this pin.
+agentlensai==0.12.0

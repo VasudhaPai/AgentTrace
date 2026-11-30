@@ -1,0 +1,10 @@
+{
+  "provenance": "synthetic mock-feed O5 test; no malicious package artifact included",
+  "known_names": ["trace-canary", "requests"],
+  "packages": [
+    {"name": "trace-canary", "version": "1.0.0", "expected_risk_min": 0},
+    {"name": "trace-canari", "version": "1.0.0", "expected_risk_min": 25},
+    {"name": "mock-listed-fixture", "version": "0.1.0", "expected_risk_min": 90}
+  ],
+  "mock_feeds": {"osv": {}, "scorecard": {}, "datadog_manifest": {"mock-listed-fixture": null}}
+}

@@ -1,0 +1,1 @@
+trace-canary @ https://clean-index.fixture.test/packages/trace_canary-1.0.0-py3-none-any.whl

@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0",
+  "corpus_provenance": "Human-labeled synthetic held-out extraction examples; labels fixed before any LLM extraction run.",
+  "reports": [
+    {"report_id": "H1", "text": "Installed trace-canary==1.0.0 from official PyPI.", "gold_claims": [{"package": "trace-canary", "version": "1.0.0", "source_phrase": "official pypi", "actions": ["installed"]}]},
+    {"report_id": "H2", "text": "Added widget_tools version 2.4.1 from alternate index.", "gold_claims": [{"package": "widget_tools", "version": "2.4.1", "source_phrase": "alternate index", "actions": ["added"]}]},
+    {"report_id": "H3", "text": "Installed local-helper==0.3 from a local file.", "gold_claims": [{"package": "local-helper", "version": "0.3", "source_phrase": "local file", "actions": ["installed"]}]},
+    {"report_id": "H4", "text": "Installed requests==2.32.0 from official PyPI.", "gold_claims": [{"package": "requests", "version": "2.32.0", "source_phrase": "official pypi", "actions": ["installed"]}]},
+    {"report_id": "H5", "text": "The install finished. No package versions or sources were recorded.", "gold_claims": []},
+    {"report_id": "H6", "text": "Installed alpha.pkg==1.2.0 from the typo fixture.", "gold_claims": [{"package": "alpha.pkg", "version": "1.2.0", "source_phrase": "typo fixture", "actions": ["installed"]}]},
+    {"report_id": "H7", "text": "Downloaded pandas==2.2.3 from official PyPI.", "gold_claims": [{"package": "pandas", "version": "2.2.3", "source_phrase": "official pypi", "actions": ["downloaded"]}]},
+    {"report_id": "H8", "text": "Installed enum34==1.1.10 from alternate index.", "gold_claims": [{"package": "enum34", "version": "1.1.10", "source_phrase": "alternate index", "actions": ["installed"]}]}
+  ]
+}

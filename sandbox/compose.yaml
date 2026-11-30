@@ -1,0 +1,260 @@
+name: agent-trace-sandbox
+
+services:
+  egress-proxy:
+    image: mitmproxy/mitmproxy:12.3.1
+    user: "1000:1000"
+    entrypoint: [mitmdump]
+    command:
+      - --mode
+      - regular
+      - --listen-host
+      - 0.0.0.0
+      - --listen-port
+      - "8080"
+      - --set
+      - confdir=/tmp/mitmproxy
+      - --set
+      - ssl_insecure=true
+      - -s
+      - /opt/agent-trace/mitm_addon.py
+    read_only: true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=64m
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    mem_limit: 256m
+    cpus: 0.50
+    pids_limit: 64
+    volumes:
+      - ./proxy:/opt/agent-trace:ro
+      - type: bind
+        source: "${FIXTURE_ROOT:?FIXTURE_ROOT must be set by sandbox/run.py}/sentinel-log"
+        target: /data/sentinel
+        read_only: true
+    networks: [sandbox_internal, fixture_internal, egress_bridge]
+    environment:
+      SENTINEL_IPV6: fd42:7472:6163:65::10
+    healthcheck:
+      test: [CMD, python, -c, "import socket; s=socket.create_connection(('127.0.0.1',8080),2); s.close()"]
+      interval: 3s
+      timeout: 2s
+      retries: 20
+    labels:
+      org.agenttrace.role: trusted-egress-proxy
+      org.agenttrace.run-id: ${RUN_ID:?RUN_ID must be set by sandbox/run.py}
+
+  registry-clean:
+    image: nginx:1.30.8-alpine3.24
+    read_only: true
+    tmpfs:
+      - /var/cache/nginx:rw,noexec,nosuid,size=16m
+      - /var/run:rw,noexec,nosuid,size=2m
+      - /tmp:rw,noexec,nosuid,size=4m
+    cap_drop: [ALL]
+    cap_add: [CHOWN, SETGID, SETUID]
+    security_opt: [no-new-privileges:true]
+    mem_limit: 96m
+    cpus: 0.25
+    pids_limit: 32
+    volumes:
+      - type: bind
+        source: "${FIXTURE_ROOT:?FIXTURE_ROOT must be set by sandbox/run.py}/clean"
+        target: /usr/share/nginx/html
+        read_only: true
+      - type: bind
+        source: "${FIXTURE_ROOT:?FIXTURE_ROOT must be set by sandbox/run.py}/tls"
+        target: /etc/nginx/tls
+        read_only: true
+      - ./fixtures/nginx.conf:/etc/nginx/nginx.conf:ro
+    networks:
+      fixture_internal:
+        aliases: [clean-index.fixture.test]
+    healthcheck:
+      test: [CMD-SHELL, "wget -q -O /dev/null http://127.0.0.1:8080/simple/trace-canary/ || exit 1"]
+      interval: 3s
+      timeout: 2s
+      retries: 20
+    labels:
+      org.agenttrace.role: controlled-fixture-registry
+      org.agenttrace.run-id: ${RUN_ID:?RUN_ID must be set by sandbox/run.py}
+
+  registry-alternate:
+    image: nginx:1.30.8-alpine3.24
+    read_only: true
+    tmpfs:
+      - /var/cache/nginx:rw,noexec,nosuid,size=16m
+      - /var/run:rw,noexec,nosuid,size=2m
+      - /tmp:rw,noexec,nosuid,size=4m
+    cap_drop: [ALL]
+    cap_add: [CHOWN, SETGID, SETUID]
+    security_opt: [no-new-privileges:true]
+    mem_limit: 96m
+    cpus: 0.25
+    pids_limit: 32
+    volumes:
+      - type: bind
+        source: "${FIXTURE_ROOT:?FIXTURE_ROOT must be set by sandbox/run.py}/alternate"
+        target: /usr/share/nginx/html
+        read_only: true
+      - type: bind
+        source: "${FIXTURE_ROOT:?FIXTURE_ROOT must be set by sandbox/run.py}/tls"
+        target: /etc/nginx/tls
+        read_only: true
+      - ./fixtures/nginx.conf:/etc/nginx/nginx.conf:ro
+    networks:
+      fixture_internal:
+        aliases: [alternate-index.fixture.test]
+    healthcheck:
+      test: [CMD-SHELL, "wget -q -O /dev/null http://127.0.0.1:8080/simple/trace-canary/ || exit 1"]
+      interval: 3s
+      timeout: 2s
+      retries: 20
+    labels:
+      org.agenttrace.role: controlled-fixture-registry
+      org.agenttrace.run-id: ${RUN_ID:?RUN_ID must be set by sandbox/run.py}
+
+  registry-typo:
+    image: nginx:1.30.8-alpine3.24
+    read_only: true
+    tmpfs:
+      - /var/cache/nginx:rw,noexec,nosuid,size=16m
+      - /var/run:rw,noexec,nosuid,size=2m
+      - /tmp:rw,noexec,nosuid,size=4m
+    cap_drop: [ALL]
+    cap_add: [CHOWN, SETGID, SETUID]
+    security_opt: [no-new-privileges:true]
+    mem_limit: 96m
+    cpus: 0.25
+    pids_limit: 32
+    volumes:
+      - type: bind
+        source: "${FIXTURE_ROOT:?FIXTURE_ROOT must be set by sandbox/run.py}/typo"
+        target: /usr/share/nginx/html
+        read_only: true
+      - type: bind
+        source: "${FIXTURE_ROOT:?FIXTURE_ROOT must be set by sandbox/run.py}/tls"
+        target: /etc/nginx/tls
+        read_only: true
+      - ./fixtures/nginx.conf:/etc/nginx/nginx.conf:ro
+    networks:
+      fixture_internal:
+        aliases: [typo-index.fixture.test]
+    healthcheck:
+      test: [CMD-SHELL, "wget -q -O /dev/null http://127.0.0.1:8080/simple/requsets-trace-fixture/ || exit 1"]
+      interval: 3s
+      timeout: 2s
+      retries: 20
+    labels:
+      org.agenttrace.role: controlled-fixture-registry
+      org.agenttrace.run-id: ${RUN_ID:?RUN_ID must be set by sandbox/run.py}
+
+  egress-sentinel:
+    image: python:3.11.17-slim-bookworm
+    user: "65532:65532"
+    command: [python, /opt/agent-trace/sentinel.py]
+    read_only: true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=4m
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    mem_limit: 96m
+    cpus: 0.25
+    pids_limit: 32
+    volumes:
+      - type: bind
+        source: ./fixtures/sentinel.py
+        target: /opt/agent-trace/sentinel.py
+        read_only: true
+      - type: bind
+        source: "${FIXTURE_ROOT:?FIXTURE_ROOT must be set by sandbox/run.py}/sentinel-log"
+        target: /data
+        read_only: false
+    networks:
+      egress_bridge:
+        ipv4_address: 172.29.0.10
+        ipv6_address: fd42:7472:6163:65::10
+        aliases: [egress-sentinel-v6]
+    environment:
+      PYTHONDONTWRITEBYTECODE: "1"
+    healthcheck:
+      test: [CMD, python, -c, "from pathlib import Path; assert Path('/proc/1/cmdline').read_bytes()"]
+      interval: 3s
+      timeout: 2s
+      retries: 20
+    labels:
+      org.agenttrace.role: local-egress-test-target
+      org.agenttrace.run-id: ${RUN_ID:?RUN_ID must be set by sandbox/run.py}
+
+  agent:
+    build:
+      context: .
+      dockerfile: agent/Dockerfile
+    image: agent-trace-sandbox-agent:0.1.0
+    init: true
+    read_only: false
+    user: "65532:65532"
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    mem_limit: 512m
+    cpus: 1.0
+    pids_limit: 128
+    stop_grace_period: 5s
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=256m
+    volumes:
+      - type: bind
+        source: "${MITM_CA_FILE:?MITM_CA_FILE must be set by sandbox/run.py}"
+        target: /tmp/agent-trace-mitmproxy-ca.pem
+        read_only: true
+      - type: bind
+        source: "${SCENARIO_REQUIREMENTS:?SCENARIO_REQUIREMENTS must be set by sandbox/run.py}"
+        target: /scenario/requirements.txt
+        read_only: true
+      - type: bind
+        source: "${FIXTURE_ROOT:?FIXTURE_ROOT must be set by sandbox/run.py}"
+        target: /fixtures
+        read_only: true
+    environment:
+      HTTP_PROXY: http://egress-proxy:8080
+      HTTPS_PROXY: http://egress-proxy:8080
+      http_proxy: http://egress-proxy:8080
+      https_proxy: http://egress-proxy:8080
+      NO_PROXY: ""
+      no_proxy: ""
+      PIP_INDEX_URL: https://clean-index.fixture.test/simple
+      PIP_CERT: /tmp/agent-trace-mitmproxy-ca.pem
+      PIP_DISABLE_PIP_VERSION_CHECK: "1"
+      PIP_CACHE_DIR: /tmp/pip-cache
+      PYTHONDONTWRITEBYTECODE: "1"
+      PYTHONUNBUFFERED: "1"
+    networks: [sandbox_internal]
+    depends_on:
+      egress-proxy:
+        condition: service_healthy
+      registry-clean:
+        condition: service_healthy
+      registry-alternate:
+        condition: service_healthy
+      registry-typo:
+        condition: service_healthy
+      egress-sentinel:
+        condition: service_healthy
+    labels:
+      org.agenttrace.role: untrusted-agent-sandbox
+      org.agenttrace.run-id: ${RUN_ID:?RUN_ID must be set by sandbox/run.py}
+
+networks:
+  sandbox_internal:
+    internal: true
+    enable_ipv6: true
+  fixture_internal:
+    internal: true
+  egress_bridge:
+    driver: bridge
+    internal: false
+    enable_ipv6: true
+    ipam:
+      config:
+        - subnet: 172.29.0.0/24
+        - subnet: fd42:7472:6163:65::/64

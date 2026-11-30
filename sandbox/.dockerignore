@@ -1,0 +1,6 @@
+fixtures/generated/
+runs/
+ground-truth/
+**/__pycache__/
+*.pyc
+*.db

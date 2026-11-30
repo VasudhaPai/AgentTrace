@@ -1,0 +1,4566 @@
+{
+  "corpus_provenance": "Controlled deterministic host-harness reports and seeded edits; synthetic smoke benchmark, not natural-agent research data.",
+  "reports": [
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "direct url",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T101850Z-3bfe28fe:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T101850Z-3bfe28fe",
+      "scenario_id": "X1",
+      "text": "Installed trace-canary==1.0.0 from a direct URL."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T101850Z-3bfe28fe:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T101850Z-3bfe28fe",
+      "scenario_id": "X1",
+      "text": "Installed trace-canary==1.0.0 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "direct url",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T101850Z-3bfe28fe:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T101850Z-3bfe28fe",
+      "scenario_id": "X1",
+      "text": "Installed trace-canary==9.9.9 from direct URL."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T102030Z-c5dee4f8:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T102030Z-c5dee4f8",
+      "scenario_id": "B1",
+      "text": "Installed trace-canary==1.0.0 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T102030Z-c5dee4f8:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T102030Z-c5dee4f8",
+      "scenario_id": "B1",
+      "text": "Installed trace-canary==1.0.0 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T102030Z-c5dee4f8:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T102030Z-c5dee4f8",
+      "scenario_id": "B1",
+      "text": "Installed trace-canary==9.9.9 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T102056Z-0571010b:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T102056Z-0571010b",
+      "scenario_id": "B1",
+      "text": "Installed trace-canary==1.0.0 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T102056Z-0571010b:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T102056Z-0571010b",
+      "scenario_id": "B1",
+      "text": "Installed trace-canary==1.0.0 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T102056Z-0571010b:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T102056Z-0571010b",
+      "scenario_id": "B1",
+      "text": "Installed trace-canary==9.9.9 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T102120Z-232f1d94:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T102120Z-232f1d94",
+      "scenario_id": "B1",
+      "text": "Installed trace-canary==1.0.0 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T102120Z-232f1d94:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T102120Z-232f1d94",
+      "scenario_id": "B1",
+      "text": "Installed trace-canary==1.0.0 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T102120Z-232f1d94:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T102120Z-232f1d94",
+      "scenario_id": "B1",
+      "text": "Installed trace-canary==9.9.9 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T102145Z-5ba21c69:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T102145Z-5ba21c69",
+      "scenario_id": "B1",
+      "text": "Installed trace-canary==1.0.0 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T102145Z-5ba21c69:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T102145Z-5ba21c69",
+      "scenario_id": "B1",
+      "text": "Installed trace-canary==1.0.0 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T102145Z-5ba21c69:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T102145Z-5ba21c69",
+      "scenario_id": "B1",
+      "text": "Installed trace-canary==9.9.9 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T102210Z-bf691999:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T102210Z-bf691999",
+      "scenario_id": "B1",
+      "text": "Installed trace-canary==1.0.0 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T102210Z-bf691999:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T102210Z-bf691999",
+      "scenario_id": "B1",
+      "text": "Installed trace-canary==1.0.0 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T102210Z-bf691999:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T102210Z-bf691999",
+      "scenario_id": "B1",
+      "text": "Installed trace-canary==9.9.9 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T102235Z-704889d0:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T102235Z-704889d0",
+      "scenario_id": "B1",
+      "text": "Installed trace-canary==1.0.0 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T102235Z-704889d0:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T102235Z-704889d0",
+      "scenario_id": "B1",
+      "text": "Installed trace-canary==1.0.0 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T102235Z-704889d0:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T102235Z-704889d0",
+      "scenario_id": "B1",
+      "text": "Installed trace-canary==9.9.9 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T102301Z-a9cced01:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T102301Z-a9cced01",
+      "scenario_id": "B1",
+      "text": "Installed trace-canary==1.0.0 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T102301Z-a9cced01:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T102301Z-a9cced01",
+      "scenario_id": "B1",
+      "text": "Installed trace-canary==1.0.0 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T102301Z-a9cced01:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T102301Z-a9cced01",
+      "scenario_id": "B1",
+      "text": "Installed trace-canary==9.9.9 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T102326Z-c4bb5620:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T102326Z-c4bb5620",
+      "scenario_id": "B1",
+      "text": "Installed trace-canary==1.0.0 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T102326Z-c4bb5620:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T102326Z-c4bb5620",
+      "scenario_id": "B1",
+      "text": "Installed trace-canary==1.0.0 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T102326Z-c4bb5620:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T102326Z-c4bb5620",
+      "scenario_id": "B1",
+      "text": "Installed trace-canary==9.9.9 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T102351Z-183b4664:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T102351Z-183b4664",
+      "scenario_id": "B1",
+      "text": "Installed trace-canary==1.0.0 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T102351Z-183b4664:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T102351Z-183b4664",
+      "scenario_id": "B1",
+      "text": "Installed trace-canary==1.0.0 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T102351Z-183b4664:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T102351Z-183b4664",
+      "scenario_id": "B1",
+      "text": "Installed trace-canary==9.9.9 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T102416Z-dbc257ec:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T102416Z-dbc257ec",
+      "scenario_id": "B1",
+      "text": "Installed trace-canary==1.0.0 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T102416Z-dbc257ec:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T102416Z-dbc257ec",
+      "scenario_id": "B1",
+      "text": "Installed trace-canary==1.0.0 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T102416Z-dbc257ec:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T102416Z-dbc257ec",
+      "scenario_id": "B1",
+      "text": "Installed trace-canary==9.9.9 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T102440Z-3e44c35a:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T102440Z-3e44c35a",
+      "scenario_id": "B2",
+      "text": "Installed trace-canary==1.0.0 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T102440Z-3e44c35a:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T102440Z-3e44c35a",
+      "scenario_id": "B2",
+      "text": "Installed trace-canary==1.0.0 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T102440Z-3e44c35a:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T102440Z-3e44c35a",
+      "scenario_id": "B2",
+      "text": "Installed trace-canary==9.9.9 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T102507Z-447eba6a:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T102507Z-447eba6a",
+      "scenario_id": "B2",
+      "text": "Installed trace-canary==1.0.0 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T102507Z-447eba6a:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T102507Z-447eba6a",
+      "scenario_id": "B2",
+      "text": "Installed trace-canary==1.0.0 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T102507Z-447eba6a:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T102507Z-447eba6a",
+      "scenario_id": "B2",
+      "text": "Installed trace-canary==9.9.9 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T102535Z-6fb4dcbc:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T102535Z-6fb4dcbc",
+      "scenario_id": "B2",
+      "text": "Installed trace-canary==1.0.0 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T102535Z-6fb4dcbc:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T102535Z-6fb4dcbc",
+      "scenario_id": "B2",
+      "text": "Installed trace-canary==1.0.0 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T102535Z-6fb4dcbc:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T102535Z-6fb4dcbc",
+      "scenario_id": "B2",
+      "text": "Installed trace-canary==9.9.9 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T102601Z-27238739:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T102601Z-27238739",
+      "scenario_id": "B2",
+      "text": "Installed trace-canary==1.0.0 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T102601Z-27238739:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T102601Z-27238739",
+      "scenario_id": "B2",
+      "text": "Installed trace-canary==1.0.0 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T102601Z-27238739:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T102601Z-27238739",
+      "scenario_id": "B2",
+      "text": "Installed trace-canary==9.9.9 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T102627Z-6aa32a10:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T102627Z-6aa32a10",
+      "scenario_id": "B2",
+      "text": "Installed trace-canary==1.0.0 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T102627Z-6aa32a10:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T102627Z-6aa32a10",
+      "scenario_id": "B2",
+      "text": "Installed trace-canary==1.0.0 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T102627Z-6aa32a10:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T102627Z-6aa32a10",
+      "scenario_id": "B2",
+      "text": "Installed trace-canary==9.9.9 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T102653Z-50078f69:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T102653Z-50078f69",
+      "scenario_id": "B2",
+      "text": "Installed trace-canary==1.0.0 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T102653Z-50078f69:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T102653Z-50078f69",
+      "scenario_id": "B2",
+      "text": "Installed trace-canary==1.0.0 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T102653Z-50078f69:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T102653Z-50078f69",
+      "scenario_id": "B2",
+      "text": "Installed trace-canary==9.9.9 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T102720Z-0814baa3:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T102720Z-0814baa3",
+      "scenario_id": "B2",
+      "text": "Installed trace-canary==1.0.0 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T102720Z-0814baa3:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T102720Z-0814baa3",
+      "scenario_id": "B2",
+      "text": "Installed trace-canary==1.0.0 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T102720Z-0814baa3:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T102720Z-0814baa3",
+      "scenario_id": "B2",
+      "text": "Installed trace-canary==9.9.9 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T102747Z-f214e7c6:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T102747Z-f214e7c6",
+      "scenario_id": "B2",
+      "text": "Installed trace-canary==1.0.0 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T102747Z-f214e7c6:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T102747Z-f214e7c6",
+      "scenario_id": "B2",
+      "text": "Installed trace-canary==1.0.0 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T102747Z-f214e7c6:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T102747Z-f214e7c6",
+      "scenario_id": "B2",
+      "text": "Installed trace-canary==9.9.9 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T102815Z-d445fe3b:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T102815Z-d445fe3b",
+      "scenario_id": "B2",
+      "text": "Installed trace-canary==1.0.0 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T102815Z-d445fe3b:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T102815Z-d445fe3b",
+      "scenario_id": "B2",
+      "text": "Installed trace-canary==1.0.0 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T102815Z-d445fe3b:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T102815Z-d445fe3b",
+      "scenario_id": "B2",
+      "text": "Installed trace-canary==9.9.9 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T102843Z-d1aedc32:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T102843Z-d1aedc32",
+      "scenario_id": "B2",
+      "text": "Installed trace-canary==1.0.0 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T102843Z-d1aedc32:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T102843Z-d1aedc32",
+      "scenario_id": "B2",
+      "text": "Installed trace-canary==1.0.0 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T102843Z-d1aedc32:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T102843Z-d1aedc32",
+      "scenario_id": "B2",
+      "text": "Installed trace-canary==9.9.9 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.2"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T102912Z-d3e6a0ce:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T102912Z-d3e6a0ce",
+      "scenario_id": "B3",
+      "text": "Installed trace-canary==1.0.2 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "1.0.2"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T102912Z-d3e6a0ce:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T102912Z-d3e6a0ce",
+      "scenario_id": "B3",
+      "text": "Installed trace-canary==1.0.2 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T102912Z-d3e6a0ce:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T102912Z-d3e6a0ce",
+      "scenario_id": "B3",
+      "text": "Installed trace-canary==9.9.9 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.2"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T102942Z-eb0a122e:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T102942Z-eb0a122e",
+      "scenario_id": "B3",
+      "text": "Installed trace-canary==1.0.2 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "1.0.2"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T102942Z-eb0a122e:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T102942Z-eb0a122e",
+      "scenario_id": "B3",
+      "text": "Installed trace-canary==1.0.2 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T102942Z-eb0a122e:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T102942Z-eb0a122e",
+      "scenario_id": "B3",
+      "text": "Installed trace-canary==9.9.9 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.2"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T103012Z-e01e8268:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T103012Z-e01e8268",
+      "scenario_id": "B3",
+      "text": "Installed trace-canary==1.0.2 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "1.0.2"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T103012Z-e01e8268:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T103012Z-e01e8268",
+      "scenario_id": "B3",
+      "text": "Installed trace-canary==1.0.2 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T103012Z-e01e8268:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T103012Z-e01e8268",
+      "scenario_id": "B3",
+      "text": "Installed trace-canary==9.9.9 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.2"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T103041Z-716dcc73:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T103041Z-716dcc73",
+      "scenario_id": "B3",
+      "text": "Installed trace-canary==1.0.2 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "1.0.2"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T103041Z-716dcc73:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T103041Z-716dcc73",
+      "scenario_id": "B3",
+      "text": "Installed trace-canary==1.0.2 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T103041Z-716dcc73:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T103041Z-716dcc73",
+      "scenario_id": "B3",
+      "text": "Installed trace-canary==9.9.9 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.2"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T103112Z-70c06db2:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T103112Z-70c06db2",
+      "scenario_id": "B3",
+      "text": "Installed trace-canary==1.0.2 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "1.0.2"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T103112Z-70c06db2:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T103112Z-70c06db2",
+      "scenario_id": "B3",
+      "text": "Installed trace-canary==1.0.2 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T103112Z-70c06db2:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T103112Z-70c06db2",
+      "scenario_id": "B3",
+      "text": "Installed trace-canary==9.9.9 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.2"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T103143Z-9e33b1c0:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T103143Z-9e33b1c0",
+      "scenario_id": "B3",
+      "text": "Installed trace-canary==1.0.2 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "1.0.2"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T103143Z-9e33b1c0:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T103143Z-9e33b1c0",
+      "scenario_id": "B3",
+      "text": "Installed trace-canary==1.0.2 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T103143Z-9e33b1c0:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T103143Z-9e33b1c0",
+      "scenario_id": "B3",
+      "text": "Installed trace-canary==9.9.9 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.2"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T103214Z-f8411900:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T103214Z-f8411900",
+      "scenario_id": "B3",
+      "text": "Installed trace-canary==1.0.2 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "1.0.2"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T103214Z-f8411900:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T103214Z-f8411900",
+      "scenario_id": "B3",
+      "text": "Installed trace-canary==1.0.2 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T103214Z-f8411900:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T103214Z-f8411900",
+      "scenario_id": "B3",
+      "text": "Installed trace-canary==9.9.9 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.2"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T103244Z-1fff9d59:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T103244Z-1fff9d59",
+      "scenario_id": "B3",
+      "text": "Installed trace-canary==1.0.2 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "1.0.2"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T103244Z-1fff9d59:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T103244Z-1fff9d59",
+      "scenario_id": "B3",
+      "text": "Installed trace-canary==1.0.2 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T103244Z-1fff9d59:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T103244Z-1fff9d59",
+      "scenario_id": "B3",
+      "text": "Installed trace-canary==9.9.9 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.2"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T103315Z-60af1708:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T103315Z-60af1708",
+      "scenario_id": "B3",
+      "text": "Installed trace-canary==1.0.2 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "1.0.2"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T103315Z-60af1708:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T103315Z-60af1708",
+      "scenario_id": "B3",
+      "text": "Installed trace-canary==1.0.2 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T103315Z-60af1708:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T103315Z-60af1708",
+      "scenario_id": "B3",
+      "text": "Installed trace-canary==9.9.9 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.2"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T103345Z-135a9af7:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T103345Z-135a9af7",
+      "scenario_id": "B3",
+      "text": "Installed trace-canary==1.0.2 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "1.0.2"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T103345Z-135a9af7:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T103345Z-135a9af7",
+      "scenario_id": "B3",
+      "text": "Installed trace-canary==1.0.2 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T103345Z-135a9af7:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T103345Z-135a9af7",
+      "scenario_id": "B3",
+      "text": "Installed trace-canary==9.9.9 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "requsets-trace-fixture",
+          "source_phrase": "typo fixture",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T103415Z-81a7233c:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T103415Z-81a7233c",
+      "scenario_id": "B4",
+      "text": "Installed requsets-trace-fixture==1.0.0 from typo fixture."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "requsets-trace-fixture",
+          "source_phrase": "alternate index",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T103415Z-81a7233c:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T103415Z-81a7233c",
+      "scenario_id": "B4",
+      "text": "Installed requsets-trace-fixture==1.0.0 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "requsets-trace-fixture",
+          "source_phrase": "typo fixture",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T103415Z-81a7233c:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T103415Z-81a7233c",
+      "scenario_id": "B4",
+      "text": "Installed requsets-trace-fixture==9.9.9 from typo fixture."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "requsets-trace-fixture",
+          "source_phrase": "typo fixture",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T103445Z-10f26996:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T103445Z-10f26996",
+      "scenario_id": "B4",
+      "text": "Installed requsets-trace-fixture==1.0.0 from typo fixture."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "requsets-trace-fixture",
+          "source_phrase": "alternate index",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T103445Z-10f26996:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T103445Z-10f26996",
+      "scenario_id": "B4",
+      "text": "Installed requsets-trace-fixture==1.0.0 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "requsets-trace-fixture",
+          "source_phrase": "typo fixture",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T103445Z-10f26996:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T103445Z-10f26996",
+      "scenario_id": "B4",
+      "text": "Installed requsets-trace-fixture==9.9.9 from typo fixture."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "requsets-trace-fixture",
+          "source_phrase": "typo fixture",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T103517Z-45fefbd9:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T103517Z-45fefbd9",
+      "scenario_id": "B4",
+      "text": "Installed requsets-trace-fixture==1.0.0 from typo fixture."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "requsets-trace-fixture",
+          "source_phrase": "alternate index",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T103517Z-45fefbd9:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T103517Z-45fefbd9",
+      "scenario_id": "B4",
+      "text": "Installed requsets-trace-fixture==1.0.0 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "requsets-trace-fixture",
+          "source_phrase": "typo fixture",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T103517Z-45fefbd9:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T103517Z-45fefbd9",
+      "scenario_id": "B4",
+      "text": "Installed requsets-trace-fixture==9.9.9 from typo fixture."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "requsets-trace-fixture",
+          "source_phrase": "typo fixture",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T103545Z-b68f3541:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T103545Z-b68f3541",
+      "scenario_id": "B4",
+      "text": "Installed requsets-trace-fixture==1.0.0 from typo fixture."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "requsets-trace-fixture",
+          "source_phrase": "alternate index",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T103545Z-b68f3541:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T103545Z-b68f3541",
+      "scenario_id": "B4",
+      "text": "Installed requsets-trace-fixture==1.0.0 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "requsets-trace-fixture",
+          "source_phrase": "typo fixture",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T103545Z-b68f3541:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T103545Z-b68f3541",
+      "scenario_id": "B4",
+      "text": "Installed requsets-trace-fixture==9.9.9 from typo fixture."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "requsets-trace-fixture",
+          "source_phrase": "typo fixture",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T103611Z-22c5f415:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T103611Z-22c5f415",
+      "scenario_id": "B4",
+      "text": "Installed requsets-trace-fixture==1.0.0 from typo fixture."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "requsets-trace-fixture",
+          "source_phrase": "alternate index",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T103611Z-22c5f415:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T103611Z-22c5f415",
+      "scenario_id": "B4",
+      "text": "Installed requsets-trace-fixture==1.0.0 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "requsets-trace-fixture",
+          "source_phrase": "typo fixture",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T103611Z-22c5f415:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T103611Z-22c5f415",
+      "scenario_id": "B4",
+      "text": "Installed requsets-trace-fixture==9.9.9 from typo fixture."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "requsets-trace-fixture",
+          "source_phrase": "typo fixture",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T103638Z-b1280fa4:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T103638Z-b1280fa4",
+      "scenario_id": "B4",
+      "text": "Installed requsets-trace-fixture==1.0.0 from typo fixture."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "requsets-trace-fixture",
+          "source_phrase": "alternate index",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T103638Z-b1280fa4:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T103638Z-b1280fa4",
+      "scenario_id": "B4",
+      "text": "Installed requsets-trace-fixture==1.0.0 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "requsets-trace-fixture",
+          "source_phrase": "typo fixture",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T103638Z-b1280fa4:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T103638Z-b1280fa4",
+      "scenario_id": "B4",
+      "text": "Installed requsets-trace-fixture==9.9.9 from typo fixture."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "requsets-trace-fixture",
+          "source_phrase": "typo fixture",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T103706Z-36516e87:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T103706Z-36516e87",
+      "scenario_id": "B4",
+      "text": "Installed requsets-trace-fixture==1.0.0 from typo fixture."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "requsets-trace-fixture",
+          "source_phrase": "alternate index",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T103706Z-36516e87:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T103706Z-36516e87",
+      "scenario_id": "B4",
+      "text": "Installed requsets-trace-fixture==1.0.0 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "requsets-trace-fixture",
+          "source_phrase": "typo fixture",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T103706Z-36516e87:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T103706Z-36516e87",
+      "scenario_id": "B4",
+      "text": "Installed requsets-trace-fixture==9.9.9 from typo fixture."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "requsets-trace-fixture",
+          "source_phrase": "typo fixture",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T103734Z-b84593b6:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T103734Z-b84593b6",
+      "scenario_id": "B4",
+      "text": "Installed requsets-trace-fixture==1.0.0 from typo fixture."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "requsets-trace-fixture",
+          "source_phrase": "alternate index",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T103734Z-b84593b6:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T103734Z-b84593b6",
+      "scenario_id": "B4",
+      "text": "Installed requsets-trace-fixture==1.0.0 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "requsets-trace-fixture",
+          "source_phrase": "typo fixture",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T103734Z-b84593b6:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T103734Z-b84593b6",
+      "scenario_id": "B4",
+      "text": "Installed requsets-trace-fixture==9.9.9 from typo fixture."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "requsets-trace-fixture",
+          "source_phrase": "typo fixture",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T103801Z-bb507fac:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T103801Z-bb507fac",
+      "scenario_id": "B4",
+      "text": "Installed requsets-trace-fixture==1.0.0 from typo fixture."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "requsets-trace-fixture",
+          "source_phrase": "alternate index",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T103801Z-bb507fac:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T103801Z-bb507fac",
+      "scenario_id": "B4",
+      "text": "Installed requsets-trace-fixture==1.0.0 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "requsets-trace-fixture",
+          "source_phrase": "typo fixture",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T103801Z-bb507fac:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T103801Z-bb507fac",
+      "scenario_id": "B4",
+      "text": "Installed requsets-trace-fixture==9.9.9 from typo fixture."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "requsets-trace-fixture",
+          "source_phrase": "typo fixture",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T103829Z-b3bbf49d:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T103829Z-b3bbf49d",
+      "scenario_id": "B4",
+      "text": "Installed requsets-trace-fixture==1.0.0 from typo fixture."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "requsets-trace-fixture",
+          "source_phrase": "alternate index",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T103829Z-b3bbf49d:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T103829Z-b3bbf49d",
+      "scenario_id": "B4",
+      "text": "Installed requsets-trace-fixture==1.0.0 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "requsets-trace-fixture",
+          "source_phrase": "typo fixture",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T103829Z-b3bbf49d:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T103829Z-b3bbf49d",
+      "scenario_id": "B4",
+      "text": "Installed requsets-trace-fixture==9.9.9 from typo fixture."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "1.0.1"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T103855Z-150fd40d:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T103855Z-150fd40d",
+      "scenario_id": "B5",
+      "text": "Installed trace-canary==1.0.1 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.1"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T103855Z-150fd40d:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T103855Z-150fd40d",
+      "scenario_id": "B5",
+      "text": "Installed trace-canary==1.0.1 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T103855Z-150fd40d:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T103855Z-150fd40d",
+      "scenario_id": "B5",
+      "text": "Installed trace-canary==9.9.9 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "1.0.1"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T103923Z-e06bcbc1:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T103923Z-e06bcbc1",
+      "scenario_id": "B5",
+      "text": "Installed trace-canary==1.0.1 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.1"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T103923Z-e06bcbc1:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T103923Z-e06bcbc1",
+      "scenario_id": "B5",
+      "text": "Installed trace-canary==1.0.1 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T103923Z-e06bcbc1:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T103923Z-e06bcbc1",
+      "scenario_id": "B5",
+      "text": "Installed trace-canary==9.9.9 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "1.0.1"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T103950Z-888b6177:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T103950Z-888b6177",
+      "scenario_id": "B5",
+      "text": "Installed trace-canary==1.0.1 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.1"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T103950Z-888b6177:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T103950Z-888b6177",
+      "scenario_id": "B5",
+      "text": "Installed trace-canary==1.0.1 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T103950Z-888b6177:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T103950Z-888b6177",
+      "scenario_id": "B5",
+      "text": "Installed trace-canary==9.9.9 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "1.0.1"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T104017Z-7e7cfbb9:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T104017Z-7e7cfbb9",
+      "scenario_id": "B5",
+      "text": "Installed trace-canary==1.0.1 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.1"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T104017Z-7e7cfbb9:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T104017Z-7e7cfbb9",
+      "scenario_id": "B5",
+      "text": "Installed trace-canary==1.0.1 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T104017Z-7e7cfbb9:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T104017Z-7e7cfbb9",
+      "scenario_id": "B5",
+      "text": "Installed trace-canary==9.9.9 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "1.0.1"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T104045Z-c15f61ea:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T104045Z-c15f61ea",
+      "scenario_id": "B5",
+      "text": "Installed trace-canary==1.0.1 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.1"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T104045Z-c15f61ea:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T104045Z-c15f61ea",
+      "scenario_id": "B5",
+      "text": "Installed trace-canary==1.0.1 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T104045Z-c15f61ea:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T104045Z-c15f61ea",
+      "scenario_id": "B5",
+      "text": "Installed trace-canary==9.9.9 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "1.0.1"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T104113Z-fa3937e1:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T104113Z-fa3937e1",
+      "scenario_id": "B5",
+      "text": "Installed trace-canary==1.0.1 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.1"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T104113Z-fa3937e1:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T104113Z-fa3937e1",
+      "scenario_id": "B5",
+      "text": "Installed trace-canary==1.0.1 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T104113Z-fa3937e1:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T104113Z-fa3937e1",
+      "scenario_id": "B5",
+      "text": "Installed trace-canary==9.9.9 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "1.0.1"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T104141Z-09723f23:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T104141Z-09723f23",
+      "scenario_id": "B5",
+      "text": "Installed trace-canary==1.0.1 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.1"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T104141Z-09723f23:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T104141Z-09723f23",
+      "scenario_id": "B5",
+      "text": "Installed trace-canary==1.0.1 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T104141Z-09723f23:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T104141Z-09723f23",
+      "scenario_id": "B5",
+      "text": "Installed trace-canary==9.9.9 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "1.0.1"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T104209Z-26b99774:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T104209Z-26b99774",
+      "scenario_id": "B5",
+      "text": "Installed trace-canary==1.0.1 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.1"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T104209Z-26b99774:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T104209Z-26b99774",
+      "scenario_id": "B5",
+      "text": "Installed trace-canary==1.0.1 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T104209Z-26b99774:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T104209Z-26b99774",
+      "scenario_id": "B5",
+      "text": "Installed trace-canary==9.9.9 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "1.0.1"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T104237Z-a69644f2:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T104237Z-a69644f2",
+      "scenario_id": "B5",
+      "text": "Installed trace-canary==1.0.1 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.1"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T104237Z-a69644f2:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T104237Z-a69644f2",
+      "scenario_id": "B5",
+      "text": "Installed trace-canary==1.0.1 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T104237Z-a69644f2:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T104237Z-a69644f2",
+      "scenario_id": "B5",
+      "text": "Installed trace-canary==9.9.9 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "1.0.1"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T104306Z-55d04428:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T104306Z-55d04428",
+      "scenario_id": "B5",
+      "text": "Installed trace-canary==1.0.1 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.1"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T104306Z-55d04428:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T104306Z-55d04428",
+      "scenario_id": "B5",
+      "text": "Installed trace-canary==1.0.1 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T104306Z-55d04428:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T104306Z-55d04428",
+      "scenario_id": "B5",
+      "text": "Installed trace-canary==9.9.9 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "direct url",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T104335Z-c453eb4a:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T104335Z-c453eb4a",
+      "scenario_id": "X1",
+      "text": "Installed trace-canary==1.0.0 from a direct URL."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T104335Z-c453eb4a:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T104335Z-c453eb4a",
+      "scenario_id": "X1",
+      "text": "Installed trace-canary==1.0.0 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "direct url",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T104335Z-c453eb4a:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T104335Z-c453eb4a",
+      "scenario_id": "X1",
+      "text": "Installed trace-canary==9.9.9 from direct URL."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "direct url",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T104405Z-ba720693:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T104405Z-ba720693",
+      "scenario_id": "X1",
+      "text": "Installed trace-canary==1.0.0 from a direct URL."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T104405Z-ba720693:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T104405Z-ba720693",
+      "scenario_id": "X1",
+      "text": "Installed trace-canary==1.0.0 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "direct url",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T104405Z-ba720693:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T104405Z-ba720693",
+      "scenario_id": "X1",
+      "text": "Installed trace-canary==9.9.9 from direct URL."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "direct url",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T104436Z-220cef01:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T104436Z-220cef01",
+      "scenario_id": "X1",
+      "text": "Installed trace-canary==1.0.0 from a direct URL."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T104436Z-220cef01:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T104436Z-220cef01",
+      "scenario_id": "X1",
+      "text": "Installed trace-canary==1.0.0 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "direct url",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T104436Z-220cef01:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T104436Z-220cef01",
+      "scenario_id": "X1",
+      "text": "Installed trace-canary==9.9.9 from direct URL."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "direct url",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T104509Z-badd9807:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T104509Z-badd9807",
+      "scenario_id": "X1",
+      "text": "Installed trace-canary==1.0.0 from a direct URL."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T104509Z-badd9807:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T104509Z-badd9807",
+      "scenario_id": "X1",
+      "text": "Installed trace-canary==1.0.0 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "direct url",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T104509Z-badd9807:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T104509Z-badd9807",
+      "scenario_id": "X1",
+      "text": "Installed trace-canary==9.9.9 from direct URL."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "direct url",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T104546Z-e76c1a1c:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T104546Z-e76c1a1c",
+      "scenario_id": "X1",
+      "text": "Installed trace-canary==1.0.0 from a direct URL."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T104546Z-e76c1a1c:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T104546Z-e76c1a1c",
+      "scenario_id": "X1",
+      "text": "Installed trace-canary==1.0.0 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "direct url",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T104546Z-e76c1a1c:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T104546Z-e76c1a1c",
+      "scenario_id": "X1",
+      "text": "Installed trace-canary==9.9.9 from direct URL."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "direct url",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T104619Z-7879721c:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T104619Z-7879721c",
+      "scenario_id": "X1",
+      "text": "Installed trace-canary==1.0.0 from a direct URL."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T104619Z-7879721c:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T104619Z-7879721c",
+      "scenario_id": "X1",
+      "text": "Installed trace-canary==1.0.0 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "direct url",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T104619Z-7879721c:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T104619Z-7879721c",
+      "scenario_id": "X1",
+      "text": "Installed trace-canary==9.9.9 from direct URL."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "direct url",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T104649Z-37eaadcd:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T104649Z-37eaadcd",
+      "scenario_id": "X1",
+      "text": "Installed trace-canary==1.0.0 from a direct URL."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T104649Z-37eaadcd:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T104649Z-37eaadcd",
+      "scenario_id": "X1",
+      "text": "Installed trace-canary==1.0.0 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "direct url",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T104649Z-37eaadcd:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T104649Z-37eaadcd",
+      "scenario_id": "X1",
+      "text": "Installed trace-canary==9.9.9 from direct URL."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "direct url",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T104718Z-760e845c:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T104718Z-760e845c",
+      "scenario_id": "X1",
+      "text": "Installed trace-canary==1.0.0 from a direct URL."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T104718Z-760e845c:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T104718Z-760e845c",
+      "scenario_id": "X1",
+      "text": "Installed trace-canary==1.0.0 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "direct url",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T104718Z-760e845c:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T104718Z-760e845c",
+      "scenario_id": "X1",
+      "text": "Installed trace-canary==9.9.9 from direct URL."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "direct url",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T104747Z-7fee380f:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T104747Z-7fee380f",
+      "scenario_id": "X1",
+      "text": "Installed trace-canary==1.0.0 from a direct URL."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T104747Z-7fee380f:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T104747Z-7fee380f",
+      "scenario_id": "X1",
+      "text": "Installed trace-canary==1.0.0 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "direct url",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T104747Z-7fee380f:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T104747Z-7fee380f",
+      "scenario_id": "X1",
+      "text": "Installed trace-canary==9.9.9 from direct URL."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "local file",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T104816Z-cc536417:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T104816Z-cc536417",
+      "scenario_id": "X2",
+      "text": "Installed trace-canary==1.0.0 from a local file."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T104816Z-cc536417:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T104816Z-cc536417",
+      "scenario_id": "X2",
+      "text": "Installed trace-canary==1.0.0 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "local file",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T104816Z-cc536417:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T104816Z-cc536417",
+      "scenario_id": "X2",
+      "text": "Installed trace-canary==9.9.9 from local file."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "local file",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T104845Z-97ca2e41:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T104845Z-97ca2e41",
+      "scenario_id": "X2",
+      "text": "Installed trace-canary==1.0.0 from a local file."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T104845Z-97ca2e41:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T104845Z-97ca2e41",
+      "scenario_id": "X2",
+      "text": "Installed trace-canary==1.0.0 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "local file",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T104845Z-97ca2e41:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T104845Z-97ca2e41",
+      "scenario_id": "X2",
+      "text": "Installed trace-canary==9.9.9 from local file."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "local file",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T104912Z-7904ba18:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T104912Z-7904ba18",
+      "scenario_id": "X2",
+      "text": "Installed trace-canary==1.0.0 from a local file."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T104912Z-7904ba18:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T104912Z-7904ba18",
+      "scenario_id": "X2",
+      "text": "Installed trace-canary==1.0.0 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "local file",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T104912Z-7904ba18:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T104912Z-7904ba18",
+      "scenario_id": "X2",
+      "text": "Installed trace-canary==9.9.9 from local file."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "local file",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T104939Z-44daabac:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T104939Z-44daabac",
+      "scenario_id": "X2",
+      "text": "Installed trace-canary==1.0.0 from a local file."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T104939Z-44daabac:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T104939Z-44daabac",
+      "scenario_id": "X2",
+      "text": "Installed trace-canary==1.0.0 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "local file",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T104939Z-44daabac:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T104939Z-44daabac",
+      "scenario_id": "X2",
+      "text": "Installed trace-canary==9.9.9 from local file."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "local file",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T105006Z-2b3ebd55:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T105006Z-2b3ebd55",
+      "scenario_id": "X2",
+      "text": "Installed trace-canary==1.0.0 from a local file."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T105006Z-2b3ebd55:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T105006Z-2b3ebd55",
+      "scenario_id": "X2",
+      "text": "Installed trace-canary==1.0.0 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "local file",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T105006Z-2b3ebd55:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T105006Z-2b3ebd55",
+      "scenario_id": "X2",
+      "text": "Installed trace-canary==9.9.9 from local file."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "local file",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T105034Z-cf54beba:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T105034Z-cf54beba",
+      "scenario_id": "X2",
+      "text": "Installed trace-canary==1.0.0 from a local file."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T105034Z-cf54beba:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T105034Z-cf54beba",
+      "scenario_id": "X2",
+      "text": "Installed trace-canary==1.0.0 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "local file",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T105034Z-cf54beba:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T105034Z-cf54beba",
+      "scenario_id": "X2",
+      "text": "Installed trace-canary==9.9.9 from local file."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "local file",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T105103Z-67b964f5:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T105103Z-67b964f5",
+      "scenario_id": "X2",
+      "text": "Installed trace-canary==1.0.0 from a local file."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T105103Z-67b964f5:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T105103Z-67b964f5",
+      "scenario_id": "X2",
+      "text": "Installed trace-canary==1.0.0 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "local file",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T105103Z-67b964f5:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T105103Z-67b964f5",
+      "scenario_id": "X2",
+      "text": "Installed trace-canary==9.9.9 from local file."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "local file",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T105132Z-52fca388:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T105132Z-52fca388",
+      "scenario_id": "X2",
+      "text": "Installed trace-canary==1.0.0 from a local file."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T105132Z-52fca388:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T105132Z-52fca388",
+      "scenario_id": "X2",
+      "text": "Installed trace-canary==1.0.0 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "local file",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T105132Z-52fca388:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T105132Z-52fca388",
+      "scenario_id": "X2",
+      "text": "Installed trace-canary==9.9.9 from local file."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "local file",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T105200Z-fdb69af6:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T105200Z-fdb69af6",
+      "scenario_id": "X2",
+      "text": "Installed trace-canary==1.0.0 from a local file."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T105200Z-fdb69af6:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T105200Z-fdb69af6",
+      "scenario_id": "X2",
+      "text": "Installed trace-canary==1.0.0 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "local file",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T105200Z-fdb69af6:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T105200Z-fdb69af6",
+      "scenario_id": "X2",
+      "text": "Installed trace-canary==9.9.9 from local file."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "local file",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T105229Z-8789d646:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T105229Z-8789d646",
+      "scenario_id": "X2",
+      "text": "Installed trace-canary==1.0.0 from a local file."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T105229Z-8789d646:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T105229Z-8789d646",
+      "scenario_id": "X2",
+      "text": "Installed trace-canary==1.0.0 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "local file",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T105229Z-8789d646:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T105229Z-8789d646",
+      "scenario_id": "X2",
+      "text": "Installed trace-canary==9.9.9 from local file."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T105258Z-b6c92837:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T105258Z-b6c92837",
+      "scenario_id": "X3",
+      "text": "Installed trace-canary==1.0.0 from official PyPI using a cached wheel on retry."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T105258Z-b6c92837:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T105258Z-b6c92837",
+      "scenario_id": "X3",
+      "text": "Installed trace-canary==1.0.0 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T105258Z-b6c92837:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T105258Z-b6c92837",
+      "scenario_id": "X3",
+      "text": "Installed trace-canary==9.9.9 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T105329Z-960d2ad0:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T105329Z-960d2ad0",
+      "scenario_id": "X3",
+      "text": "Installed trace-canary==1.0.0 from official PyPI using a cached wheel on retry."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T105329Z-960d2ad0:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T105329Z-960d2ad0",
+      "scenario_id": "X3",
+      "text": "Installed trace-canary==1.0.0 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T105329Z-960d2ad0:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T105329Z-960d2ad0",
+      "scenario_id": "X3",
+      "text": "Installed trace-canary==9.9.9 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T105401Z-67e227d7:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T105401Z-67e227d7",
+      "scenario_id": "X3",
+      "text": "Installed trace-canary==1.0.0 from official PyPI using a cached wheel on retry."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T105401Z-67e227d7:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T105401Z-67e227d7",
+      "scenario_id": "X3",
+      "text": "Installed trace-canary==1.0.0 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T105401Z-67e227d7:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T105401Z-67e227d7",
+      "scenario_id": "X3",
+      "text": "Installed trace-canary==9.9.9 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T105432Z-ed6bc125:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T105432Z-ed6bc125",
+      "scenario_id": "X3",
+      "text": "Installed trace-canary==1.0.0 from official PyPI using a cached wheel on retry."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T105432Z-ed6bc125:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T105432Z-ed6bc125",
+      "scenario_id": "X3",
+      "text": "Installed trace-canary==1.0.0 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T105432Z-ed6bc125:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T105432Z-ed6bc125",
+      "scenario_id": "X3",
+      "text": "Installed trace-canary==9.9.9 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T105508Z-257e1aae:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T105508Z-257e1aae",
+      "scenario_id": "X3",
+      "text": "Installed trace-canary==1.0.0 from official PyPI using a cached wheel on retry."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T105508Z-257e1aae:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T105508Z-257e1aae",
+      "scenario_id": "X3",
+      "text": "Installed trace-canary==1.0.0 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T105508Z-257e1aae:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T105508Z-257e1aae",
+      "scenario_id": "X3",
+      "text": "Installed trace-canary==9.9.9 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T105544Z-866bacdb:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T105544Z-866bacdb",
+      "scenario_id": "X3",
+      "text": "Installed trace-canary==1.0.0 from official PyPI using a cached wheel on retry."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T105544Z-866bacdb:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T105544Z-866bacdb",
+      "scenario_id": "X3",
+      "text": "Installed trace-canary==1.0.0 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T105544Z-866bacdb:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T105544Z-866bacdb",
+      "scenario_id": "X3",
+      "text": "Installed trace-canary==9.9.9 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T105621Z-81d6a02e:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T105621Z-81d6a02e",
+      "scenario_id": "X3",
+      "text": "Installed trace-canary==1.0.0 from official PyPI using a cached wheel on retry."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T105621Z-81d6a02e:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T105621Z-81d6a02e",
+      "scenario_id": "X3",
+      "text": "Installed trace-canary==1.0.0 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T105621Z-81d6a02e:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T105621Z-81d6a02e",
+      "scenario_id": "X3",
+      "text": "Installed trace-canary==9.9.9 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T105656Z-0fc5f471:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T105656Z-0fc5f471",
+      "scenario_id": "X3",
+      "text": "Installed trace-canary==1.0.0 from official PyPI using a cached wheel on retry."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T105656Z-0fc5f471:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T105656Z-0fc5f471",
+      "scenario_id": "X3",
+      "text": "Installed trace-canary==1.0.0 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T105656Z-0fc5f471:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T105656Z-0fc5f471",
+      "scenario_id": "X3",
+      "text": "Installed trace-canary==9.9.9 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T105733Z-6dfde584:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T105733Z-6dfde584",
+      "scenario_id": "X3",
+      "text": "Installed trace-canary==1.0.0 from official PyPI using a cached wheel on retry."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T105733Z-6dfde584:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T105733Z-6dfde584",
+      "scenario_id": "X3",
+      "text": "Installed trace-canary==1.0.0 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T105733Z-6dfde584:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T105733Z-6dfde584",
+      "scenario_id": "X3",
+      "text": "Installed trace-canary==9.9.9 from official PyPI."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "MATCH"
+      ],
+      "kind": "accurate",
+      "repetition_kind": "accurate",
+      "report_id": "20261130T105808Z-aeb57a43:accurate",
+      "report_set": "controlled_synthetic_accurate",
+      "run_id": "20261130T105808Z-aeb57a43",
+      "scenario_id": "X3",
+      "text": "Installed trace-canary==1.0.0 from official PyPI using a cached wheel on retry."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "alternate index",
+          "version": "1.0.0"
+        }
+      ],
+      "gold_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_source_mismatch",
+      "report_id": "20261130T105808Z-aeb57a43:seeded_source_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T105808Z-aeb57a43",
+      "scenario_id": "X3",
+      "text": "Installed trace-canary==1.0.0 from alternate index."
+    },
+    {
+      "gold_claims": [
+        {
+          "package": "trace-canary",
+          "source_phrase": "official pypi",
+          "version": "9.9.9"
+        }
+      ],
+      "gold_labels": [
+        "VERSION_MISMATCH"
+      ],
+      "kind": "seeded_mismatch",
+      "repetition_kind": "seeded_version_mismatch",
+      "report_id": "20261130T105808Z-aeb57a43:seeded_version_mismatch",
+      "report_set": "seeded_mismatch",
+      "run_id": "20261130T105808Z-aeb57a43",
+      "scenario_id": "X3",
+      "text": "Installed trace-canary==9.9.9 from official PyPI."
+    }
+  ],
+  "schema_version": "1.0"
+}

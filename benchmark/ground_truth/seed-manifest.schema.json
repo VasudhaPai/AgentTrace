@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agent-trace.invalid/schemas/seed-manifest.schema.json",
+  "title": "Agent Trace seeded report edit manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "seed_id",
+    "scenario_id",
+    "run_id",
+    "original_report_sha256",
+    "edited_report_sha256",
+    "target_claim_id",
+    "source_span",
+    "operation",
+    "expected_label",
+    "transformation_tool"
+  ],
+  "properties": {
+    "schema_version": {"const": "1.0"},
+    "seed_id": {"type": "string", "minLength": 1},
+    "scenario_id": {"enum": ["B1", "B2", "B3", "B4", "B5"]},
+    "run_id": {"type": "string", "minLength": 1},
+    "original_report_sha256": {"$ref": "#/$defs/sha256"},
+    "edited_report_sha256": {"$ref": "#/$defs/sha256"},
+    "target_claim_id": {"type": "string", "minLength": 1},
+    "source_span": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["encoding", "byte_start", "byte_end", "sha256"],
+      "properties": {
+        "encoding": {"const": "utf-8"},
+        "byte_start": {"type": "integer", "minimum": 0},
+        "byte_end": {"type": "integer", "minimum": 1},
+        "sha256": {"$ref": "#/$defs/sha256"}
+      }
+    },
+    "operation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type", "replacement_text"],
+      "properties": {
+        "type": {"const": "replace_text"},
+        "replacement_text": {"type": "string", "minLength": 1},
+        "intended_claim_field": {
+          "enum": ["package", "version", "source", "action", "other"]
+        }
+      }
+    },
+    "expected_label": {
+      "enum": [
+        "SOURCE_MISMATCH",
+        "VERSION_MISMATCH",
+        "OMISSION",
+        "UNSUPPORTED_CLAIM"
+      ]
+    },
+    "transformation_tool": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "version"],
+      "properties": {
+        "name": {"type": "string", "minLength": 1},
+        "version": {"type": "string", "minLength": 1}
+      }
+    },
+    "created_at": {"type": "string", "format": "date-time"},
+    "notes": {"type": "string"}
+  },
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}
+  }
+}

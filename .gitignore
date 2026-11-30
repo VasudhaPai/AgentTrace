@@ -1,0 +1,24 @@
+# Local evidence and execution artifacts
+evidence/store*.jsonl
+service/*.jsonl
+sandbox/runs/**
+!sandbox/runs/.gitignore
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+eval/.synthetic-fixtures/
+
+# Local development dependencies, credentials, and TLS material
+agentlens/
+.env
+.env.*
+*.key
+*.pem
+*.crt
+*.p12
+*.pfx
+
+# Workspace files unrelated to Agent Trace
+*.xlsx
+.corepack-cache/
+tmp*/

@@ -1,0 +1,20 @@
+{
+  "latency_definition": "host monotonic time from completion of evidence collection to completed alert append",
+  "median_ms": 325.526,
+  "p90_ms": 325.526,
+  "sample_count": 1,
+  "samples": [
+    {
+      "alert_labels": [
+        "SOURCE_MISMATCH"
+      ],
+      "evidence_to_alert_latency_ms": 325.526,
+      "run_id": "20261130T110550Z-bdc62a7f",
+      "scenario_id": "B2",
+      "source": "sandbox/runs/20261130T110550Z-bdc62a7f/run-record.json"
+    }
+  ],
+  "samples_ms": [
+    325.526
+  ]
+}

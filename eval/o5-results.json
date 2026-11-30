@@ -1,0 +1,81 @@
+{
+  "cases": [
+    {
+      "expectation_met": true,
+      "expected_risk_min": 0,
+      "name": "trace-canary",
+      "risk": {
+        "coverage": {
+          "DataDog": true,
+          "OSV": true,
+          "OpenSSF": true,
+          "typosquatting": true
+        },
+        "score": 0,
+        "score_semantics": "deterministic triage score; not a probability or reconciliation verdict",
+        "signals": []
+      },
+      "version": "1.0.0"
+    },
+    {
+      "expectation_met": true,
+      "expected_risk_min": 25,
+      "name": "trace-canari",
+      "risk": {
+        "coverage": {
+          "DataDog": true,
+          "OSV": true,
+          "OpenSSF": true,
+          "typosquatting": true
+        },
+        "score": 28,
+        "score_semantics": "deterministic triage score; not a probability or reconciliation verdict",
+        "signals": [
+          {
+            "near": "trace-canary",
+            "points": 28,
+            "similarity": 0.9167,
+            "source": "typosquatting_similarity"
+          }
+        ]
+      },
+      "version": "1.0.0"
+    },
+    {
+      "expectation_met": true,
+      "expected_risk_min": 90,
+      "name": "mock-listed-fixture",
+      "risk": {
+        "coverage": {
+          "DataDog": true,
+          "OSV": true,
+          "OpenSSF": true,
+          "typosquatting": true
+        },
+        "score": 90,
+        "score_semantics": "deterministic triage score; not a probability or reconciliation verdict",
+        "signals": [
+          {
+            "listed": true,
+            "points": 90,
+            "source": "DataDog"
+          }
+        ]
+      },
+      "version": "0.1.0"
+    }
+  ],
+  "coverage": {
+    "cases": 3,
+    "cases_with_signal": 2
+  },
+  "evaluation": "O5 mock feeds; kept outside B1-B6 detection metrics",
+  "expectation_rate": {
+    "estimate": 1.0,
+    "high": 1.0,
+    "low": 0.43849391955098227,
+    "successes": 3,
+    "total": 3
+  },
+  "source_fixture": "eval/o5_fixture.json"
+}
