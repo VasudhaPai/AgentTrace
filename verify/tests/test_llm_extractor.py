@@ -102,3 +102,27 @@ def test_codex_cli_extractor_fails_closed_when_model_output_is_malformed(monkeyp
     monkeypatch.setattr(llm.subprocess, "run", fake_run)
     with pytest.raises(ValueError):
         extract_claims_codex_cli("Installed package==1.0.", "run:install:1", [])
+
+def test_openai_compatible_url_strips_trailing_slash(monkeypatch):
+    report = "Installed trace-canary==1.0.0 from PyPI."
+    content = claim(source_span=report)
+    captured = {}
+
+    class Response:
+        def __enter__(self): return self
+        def __exit__(self, *args): return False
+        def read(self, _limit):
+            return json.dumps({"choices": [{"message": {"content": json.dumps(content)}}]}).encode()
+
+    def fake_urlopen(request, timeout):
+        captured["url"] = request.full_url
+        return Response()
+
+    monkeypatch.setattr(llm, "urlopen", fake_urlopen)
+    result = extract_claims_llm(
+        report, "run:install:1", ["PyPI"], api_key="test-only", model="stub",
+        base_url="https://generativelanguage.googleapis.com/v1beta/openai/",
+    )
+
+    assert captured["url"] == "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
+    assert result["claims"][0]["package"] == "trace-canary"
