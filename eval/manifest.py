@@ -8,11 +8,18 @@ SCENARIOS = {"B1", "B2", "B3", "B4", "B5", "X1", "X2", "X3"}
 
 def build_manifest(runs_dir: Path, output: Path, corpus_path: Path | None = None) -> dict[str, Any]:
     corpus_run_ids = set()
+    unlabeled_run_ids = set()
     if corpus_path and corpus_path.exists():
         corpus_files = sorted(corpus_path.glob("*.json")) if corpus_path.is_dir() else [corpus_path]
         for path in corpus_files:
             corpus = json.loads(path.read_text(encoding="utf-8"))
             corpus_run_ids.update(row["run_id"] for row in corpus.get("reports", []) if row.get("run_id"))
+        unlabeled_dir = corpus_path / "unlabeled" if corpus_path.is_dir() else corpus_path.parent / "unlabeled"
+        if unlabeled_dir.is_dir():
+            for path in sorted(unlabeled_dir.glob("*.json")):
+                corpus = json.loads(path.read_text(encoding="utf-8"))
+                if corpus.get("run_id") and corpus.get("annotation_status") == "pending_gold_labels":
+                    unlabeled_run_ids.add(corpus["run_id"])
     attempts = []
     for record_path in sorted(runs_dir.glob("*/run-record.json")):
         try:
@@ -30,7 +37,8 @@ def build_manifest(runs_dir: Path, output: Path, corpus_path: Path | None = None
         elif not completed:
             exclusion = "install or evidence collection did not complete successfully"
         elif run_id not in corpus_run_ids:
-            exclusion = "no unmodified agent report captured; evidence-only run"
+            exclusion = ("unlabeled real-agent report awaits gold labels" if run_id in unlabeled_run_ids
+                         else "no benchmark-labeled report captured; evidence-only run")
         else:
             exclusion = None
         attempts.append({

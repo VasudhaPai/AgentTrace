@@ -10,7 +10,7 @@ from verify.claims import normalize_name
 
 OSV_ENDPOINT = "https://api.osv.dev/v1/query"
 SCORECARD_ENDPOINT = "https://api.scorecard.dev/projects"
-DATADOG_MANIFEST_URL = "https://github.com/DataDog/malicious-software-packages-dataset/blob/main/samples/pypi/manifest.json"
+DATADOG_MANIFEST_URL = "https://raw.githubusercontent.com/DataDog/malicious-software-packages-dataset/main/samples/pypi/manifest.json"
 
 def _http_json(url: str, payload: dict[str, Any] | None = None, timeout: float = 8) -> Any:
     body = json.dumps(payload).encode() if payload is not None else None
@@ -24,6 +24,18 @@ def load_datadog_manifest(path: Path) -> dict[str, Any]:
     if not isinstance(value, dict) or not all(isinstance(k, str) for k in value):
         raise ValueError("DataDog package manifest must be an object keyed by package name")
     return {normalize_name(k): v for k, v in value.items()}
+
+def fetch_datadog_manifest(requester: Callable[..., Any] | None = None) -> dict[str, Any]:
+    """Fetch only the dataset's JSON metadata index; never retrieve sample archives."""
+    if requester is None:
+        request = urllib.request.Request(DATADOG_MANIFEST_URL, headers={"User-Agent": "AgentTrace-defensive-research/1.0"})
+        with urllib.request.urlopen(request, timeout=12) as response:
+            payload = json.loads(response.read(2_000_000))
+    else:
+        payload = requester(DATADOG_MANIFEST_URL)
+    if not isinstance(payload, dict) or not all(isinstance(k, str) for k in payload):
+        raise ValueError("DataDog manifest response must be an object keyed by package name")
+    return {normalize_name(k): v for k, v in payload.items()}
 
 def package_is_listed(name: str, version: str | None, manifest: dict[str, Any]) -> bool | None:
     normalized = normalize_name(name)

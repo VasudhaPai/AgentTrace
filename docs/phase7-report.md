@@ -7,19 +7,25 @@
 records separately. Unknown evidence runs and ambiguous install joins are
 rejected. The service refuses non-loopback binds.
 
-`sandbox/host_harness.py` runs the controller on the host and executes its shell
-tool with structured `docker exec` arguments. The sandbox remains on the
-internal Docker network; it receives no store key, AgentLens key, Docker socket,
-or model API credentials. The host relay records the final report as
-`AGENT_REPORTED` with its run ID. The included controller is deterministic and
-exists to verify the boundary and data path; it is not an AI coding agent.
+`sandbox/host_harness.py` now includes both the deterministic smoke controller
+and `CodexCliAgent`. The Codex path runs on the host and exposes only a
+single-tool MCP server, which executes structured argv through `docker exec`
+and records each command in a host transcript. Codex's built-in shell, patch,
+browser, image, web, app, plugin and delegation tools are disabled. The sandbox
+receives no store key, AgentLens key, Docker socket, Codex process, or model API
+credentials. The host relay records the final report as `AGENT_REPORTED` with
+its run ID. Natural Codex reports from the repetition runner are stored under
+`benchmark/reports/unlabeled/` and excluded from scoring until human gold labels
+are supplied.
 
-`verify/llm_extractor.py` is an opt-in OpenAI-compatible extractor with fixed
-JSON-schema output, strict local validation, quoted report text as untrusted
-data, and no tools. Reconciliation remains deterministic. An eight-report
-pre-labeled held-out corpus and an evaluation command are available. Per the
-user's choice, no model provider is configured, so the LLM extractor has not
-been run or scored.
+`verify/llm_extractor.py` supports both the existing OpenAI-compatible endpoint
+and a Codex CLI session. The Codex invocation requests fixed-schema JSON,
+disables the CLI's built-in tools, JSON-quotes the report as untrusted data, and
+passes its output through strict local validation. Reconciliation remains
+deterministic. The eight-report held-out corpus was labeled before extraction.
+The selected Codex CLI session could not complete inference in this workspace:
+`codex exec` exited 1 while starting its app-server (`Access is denied`, OS
+error 5). No model response was produced and no held-out metrics were written.
 
 ## Verification
 
@@ -32,8 +38,8 @@ been run or scored.
   `eval/run_manifest.json`; run output and report records live under
   `sandbox/runs/`. Reports are deterministic, and seeded source/version edits
   are separate from those reports.
-- `python -m pytest -p no:cacheprovider sandbox/tests evidence/tests verify/tests service/tests -q`:
-  57 tests pass, including host-loop report joining, record provenance,
+- `python -m pytest -p no:cacheprovider sandbox/tests evidence/tests verify/tests service/tests eval/tests -q`:
+  66 tests pass, including host-loop report joining, MCP tool boundaries,
   adversarial extractor-output rejection, prompt-injection-as-data behavior,
   and measured API alert timing.
 - `eval/phase5-results.json` contains the full confusion matrix and Wilson
@@ -47,7 +53,8 @@ been run or scored.
   diagnostic measured median 197.992 ms and p90 223.092 ms from reconciliation
   start to alert append; it is not evidence-to-alert latency.
 - `python -m eval.o5` remains a separate mocked O5 check and must not be mixed
-  into B1-B6 detection rates.
+  into B1-B6 detection rates. `python -m eval.o5_live` reached OSV, Scorecard,
+  and DataDog metadata in its elevated retry; details are in `docs/phase6-report.md`.
 
 ## Confusion matrix
 
@@ -62,18 +69,23 @@ been run or scored.
 
 ## What remains unverified
 
-- No natural or model-generated coding-agent reports were evaluated. The
-  deterministic task controller's reports cannot support claims about agent
-  self-report behavior.
-- The LLM adapter was not called because the provider and credentials are not
-  configured. Held-out extraction accuracy therefore remains unmeasured.
+- No natural or model-generated coding-agent reports were evaluated. Codex
+  adapter code is present, but Docker is not installed/on PATH in this current
+  workspace, so no live Codex task could be run.
+- The held-out extractor was attempted using the authenticated Codex CLI
+  session, but the CLI failed before inference with a Windows access-denied
+  error while starting its app-server. Held-out extraction accuracy remains
+  unmeasured.
 - One evidence-to-alert timing sample cannot characterize latency across load,
   scenarios, or deployments. The 168 report-processing samples are diagnostic
   only.
-- No live OSV, OpenSSF Scorecard, or DataDog feed behavior was evaluated here;
-  O5 remains mocked and separate.
-- The dashboard was verified by HTTP tests, not an interactive visual browser
-  inspection. The prototype service remains loopback-only and unauthenticated.
+- Live OSV, OpenSSF Scorecard, and DataDog metadata requests succeeded on one
+  canary query; production feed coverage and triage weights remain unverified.
+  See the separate Phase 6 report.
+- Visual inspection with isolated headless Edge showed the dashboard and the
+  run list loading. Alerts and verification results were empty in this view;
+  populated alert/result rendering and interactive refresh were not verified.
+  The prototype service remains loopback-only and unauthenticated.
 - The local SHA-256 chain-head tag is not a cryptographic signature; a host
   administrator able to replace both the evidence chain and anchor can
   recompute them. TLS upstream verification for owned self-signed fixture

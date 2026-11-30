@@ -4,9 +4,15 @@ import json
 import unittest
 from pathlib import Path
 
-from verify.threat_intel import package_is_listed, query_osv, query_scorecard, score_package
+from verify.threat_intel import fetch_datadog_manifest, package_is_listed, query_osv, query_scorecard, score_package
 
 class ThreatIntelTests(unittest.TestCase):
+    def test_datadog_live_fetch_reads_only_metadata_manifest(self):
+        seen = []
+        result = fetch_datadog_manifest(lambda url: (seen.append(url) or {"Foo_Bar": ["1.0"]}))
+        self.assertEqual(seen, ["https://raw.githubusercontent.com/DataDog/malicious-software-packages-dataset/main/samples/pypi/manifest.json"])
+        self.assertEqual(result, {"foo-bar": ["1.0"]})
+
     def test_datadog_manifest_all_versions_and_version_scoped(self):
         feed = {"all-bad": None, "one-bad": ["1.2.3"]}
         self.assertIs(package_is_listed("all_bad", "0.1", feed), True)

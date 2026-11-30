@@ -1,7 +1,7 @@
 import pytest
 from pathlib import Path
 
-from sandbox.host_harness import DeterministicSmokeAgent, relay_report, run_host_loop
+from sandbox.host_harness import CodexCliAgent, DeterministicSmokeAgent, DockerExecShell, relay_report, run_host_loop
 from service.app import read_jsonl
 
 TMP = Path(__file__).parent / ".host-harness-test-tmp"
@@ -39,3 +39,15 @@ def test_host_loop_rejects_report_reassigned_to_another_run():
             return {"run_id": "attacker-run", "final_report": "done"}
     with pytest.raises(ValueError):
         run_host_loop(run_id="trusted-run", scenario="B1", container="agent", agent=WrongRun())
+
+
+def test_codex_agent_refuses_unrestricted_host_shell_callback():
+    agent = CodexCliAgent()
+    with pytest.raises(TypeError, match="DockerExecShell"):
+        agent.run(run_id="run-1", scenario="B1", shell=lambda argv: {"exit_code": 0, "output": ""})
+
+
+def test_codex_agent_rejects_malformed_run_id_before_launch():
+    agent = CodexCliAgent()
+    with pytest.raises(ValueError, match="run ID"):
+        agent.run(run_id="../outside", scenario="B1", shell=DockerExecShell("sandbox"))

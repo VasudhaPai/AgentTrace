@@ -234,29 +234,42 @@ Implemented in `verify/`: canonical-source mapping, PEP 503 package-name
 normalization, fixed-schema claim validation, conservative deterministic report
 extraction baseline, evidence-specific gap handling, and deterministic
 reconciliation with the label set above. Unit tests exercise every label.
-The LLM-backed extractor remains unconfigured; the current baseline avoids an
-unconfigured provider and keeps all verdict logic deterministic. See
+The Codex CLI extractor and fixed-schema provider adapter are implemented, but
+the selected local Codex session failed before inference, so held-out extraction
+metrics are not yet available. Reconciliation and verdicts remain deterministic.
+See
 [`phase5-report.md`](docs/phase5-report.md).
 
 ### Phase 6: Threat intelligence (O5)
 
 OSV, OpenSSF Scorecard, local DataDog manifest and typosquatting adapters are
 implemented in `verify/threat_intel.py`. Mock-feed evaluation is separate from
-B1-B6. Live feed data and production risk weights remain unverified. See
+B1-B6. A metadata-only live check reached all three feeds for a harmless
+`requests==2.32.0` canary. Live results and the scope limits are recorded in
+the Phase 6 report; production feed behavior and risk weights remain
+unverified. See
 [`phase6-report.md`](docs/phase6-report.md).
 
 ### Phase 7: Integration and evaluation (O6)
 
 Implemented as a loopback-only local API, minimal dashboard, deterministic
 alerts, manifest-driven evaluation, and a host-side deterministic agent harness.
-The harness runs its controller on the host and invokes the sandbox shell only
-through `docker exec`; its final report is relayed as a separate
-`AGENT_REPORTED` record. An 80-attempt, 10-per-scenario deterministic smoke
-matrix and a live evidence-to-alert timing are recorded. These are not natural
-AI-agent research results. The LLM extractor and its pre-labeled held-out
-corpus are implemented but were not evaluated because no provider is
-configured. An AgentLens mirror remains optional and is not used. See
+A Codex CLI host-agent adapter is implemented with its only exposed tool
+forwarding structured commands through `docker exec`; sandbox credentials are
+not provided. It could not run live because Docker is unavailable here. The
+80-attempt deterministic smoke matrix remains a harness check, not natural
+AI-agent research. The Codex session extractor and pre-labeled held-out corpus
+are implemented, but local Codex CLI execution failed before inference. An
+AgentLens mirror remains optional and is not used. See
 [`phase7-report.md`](docs/phase7-report.md).
+
+To collect real Codex reports after Docker and Codex CLI are available, run
+`python -m eval.run_repetitions --agent codex-cli --repetitions 10`. Reports
+are saved as unlabeled and excluded from benchmark metrics until human gold
+claims are added. To evaluate the held-out extractor with an authenticated
+Codex CLI session, set `AGENT_TRACE_LLM_PROVIDER=codex-cli` and run
+`python -m eval.run_llm_extractor`; this has not completed successfully in the
+current workspace.
 
 ## 5. Proposed layout
 

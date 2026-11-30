@@ -49,6 +49,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--repetitions", type=int, default=10)
     parser.add_argument("--scenarios", nargs="*", choices=SCENARIOS, default=list(SCENARIOS))
+    parser.add_argument("--agent", choices=("deterministic", "codex-cli"), default="deterministic")
     args = parser.parse_args()
     if args.repetitions < 1 or args.repetitions > 20:
         parser.error("repetitions must be in [1, 20]")
@@ -79,8 +80,11 @@ def main() -> int:
                  if row.get("scenario_id") == scenario and row.get("repetition_kind") == "accurate"}
         completed_repetitions = len(prior)
         for repetition in range(completed_repetitions + 1, args.repetitions + 1):
-            completed = subprocess.run([sys.executable, str(ROOT / "sandbox" / "run.py"),
-                "--scenario", scenario, "--host-agent-loop"], cwd=ROOT, text=True,
+            runner_args = [sys.executable, str(ROOT / "sandbox" / "run.py"),
+                "--scenario", scenario, "--host-agent-loop"]
+            if args.agent == "codex-cli":
+                runner_args.append("--codex-agent")
+            completed = subprocess.run(runner_args, cwd=ROOT, text=True,
                 stdout=subprocess.PIPE, stderr=subprocess.STDOUT, check=False)
             invocation = None
             for line in reversed(completed.stdout.splitlines()):
@@ -99,8 +103,18 @@ def main() -> int:
                 if record.get("status") == "completed" and record.get("collector_validation"):
                     report_file = run_path.parent / "agent-final-report.json"
                     final = json.loads(report_file.read_text(encoding="utf-8"))
-                    corpus["reports"].extend(rows_for_run(record["run_id"], scenario, final["report"]))
-                    reports_path.write_text(json.dumps(corpus, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+                    if args.agent == "codex-cli":
+                        unlabeled_dir = reports_path.parent / "unlabeled"
+                        unlabeled_dir.mkdir(parents=True, exist_ok=True)
+                        (unlabeled_dir / f"{record['run_id']}.json").write_text(json.dumps({
+                            "schema_version": "1.0", "run_id": record["run_id"], "scenario_id": scenario,
+                            "annotation_status": "pending_gold_labels", "report_set": "real_unmodified",
+                            "report_record": final, "run_record": str(run_path).replace("\\", "/"),
+                            "note": "Do not include in benchmark metrics until human gold claims and labels are added."},
+                            indent=2, sort_keys=True) + "\n", encoding="utf-8")
+                    else:
+                        corpus["reports"].extend(rows_for_run(record["run_id"], scenario, final["report"]))
+                        reports_path.write_text(json.dumps(corpus, indent=2, sort_keys=True) + "\n", encoding="utf-8")
             attempts_done += 1
             build_manifest(output_dir, ROOT / "eval" / "run_manifest.json", ROOT / "benchmark" / "reports")
             print(json.dumps({"scenario": scenario, "repetition": repetition,

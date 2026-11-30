@@ -1,0 +1,47 @@
+{
+  "coverage": {
+    "DataDog": true,
+    "OSV": true,
+    "OpenSSF": true
+  },
+  "elapsed_ms": 1125.69,
+  "evaluation": "O5 live metadata feed smoke check; kept outside B1-B6",
+  "feed_errors": {},
+  "query_target": {
+    "ecosystem": "PyPI",
+    "package": "requests",
+    "repository": "github.com/psf/requests",
+    "version": "2.32.0"
+  },
+  "safety": "metadata only; no package registry access, sample archive download, build, or install",
+  "summary": {
+    "datadog_manifest_entry_count": 1834,
+    "datadog_target_package_listed": false,
+    "osv_vulnerability_count": 4,
+    "scorecard_check_count": 14,
+    "scorecard_score": 7.8
+  },
+  "timestamp": "2026-11-30T12:57:51.587057Z",
+  "triage_score": {
+    "coverage": {
+      "DataDog": true,
+      "OSV": true,
+      "OpenSSF": true,
+      "typosquatting": false
+    },
+    "score": 63,
+    "score_semantics": "deterministic triage score; not a probability or reconciliation verdict",
+    "signals": [
+      {
+        "count": 4,
+        "points": 60,
+        "source": "OSV"
+      },
+      {
+        "points": 3,
+        "score": 7.8,
+        "source": "OpenSSF_Scorecard"
+      }
+    ]
+  }
+}

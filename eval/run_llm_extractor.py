@@ -4,12 +4,13 @@ from __future__ import annotations
 
 import json
 import os
+import shutil
 import sys
 from pathlib import Path
 
 from eval.metrics import wilson
 from verify.claims import normalize_name
-from verify.llm_extractor import ExtractorConfigurationError, extract_claims_llm
+from verify.llm_extractor import ExtractorConfigurationError, extract_claims_codex_cli, extract_claims_llm
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -24,15 +25,34 @@ def main() -> int:
     corpus = json.loads(source.read_text(encoding="utf-8"))
     if not corpus.get("corpus_provenance", "").startswith("Human-labeled"):
         raise SystemExit("held-out corpus must have pre-extraction label provenance")
-    if not os.environ.get("AGENT_TRACE_LLM_API_KEY") or not os.environ.get("AGENT_TRACE_LLM_MODEL"):
-        print("NOT RUN: set AGENT_TRACE_LLM_API_KEY and AGENT_TRACE_LLM_MODEL; no model call was made.")
+    provider = os.environ.get("AGENT_TRACE_LLM_PROVIDER", "openai-compatible")
+    if provider == "codex-cli":
+        extractor = extract_claims_codex_cli
+        model = os.environ.get("AGENT_TRACE_LLM_MODEL")
+    elif provider == "openai-compatible":
+        if not os.environ.get("AGENT_TRACE_LLM_API_KEY") or not os.environ.get("AGENT_TRACE_LLM_MODEL"):
+            print("NOT RUN: configure a provider and model; no model call was made.")
+            return 2
+        extractor = extract_claims_llm
+        model = os.environ["AGENT_TRACE_LLM_MODEL"]
+    else:
+        raise SystemExit("AGENT_TRACE_LLM_PROVIDER must be codex-cli or openai-compatible")
+    if provider == "codex-cli" and shutil.which("codex") is None:
+        print("NOT RUN: Codex CLI is not installed; no model call was made.")
         return 2
     canonical = json.loads((ROOT / "config" / "canonical_sources.json").read_text(encoding="utf-8"))
     rows = []
     tp = predicted_total = gold_total = exact = 0
     for index, item in enumerate(corpus["reports"], 1):
         event_id = f"heldout:{item['report_id']}:install:1"
-        result = extract_claims_llm(item["text"], event_id, canonical["source_phrases"])
+        try:
+            if provider == "codex-cli":
+                result = extractor(item["text"], event_id, canonical["source_phrases"], model=model)
+            else:
+                result = extractor(item["text"], event_id, canonical["source_phrases"])
+        except Exception as exc:
+            print(f"NOT COMPLETED: held-out report {item['report_id']} failed before inference completed ({type(exc).__name__}); no aggregate metrics were written.")
+            return 2
         predicted = canonical_claims(result["claims"])
         expected = canonical_claims(item["gold_claims"])
         tp += len(predicted & expected)
@@ -42,12 +62,14 @@ def main() -> int:
         rows.append({"report_id": item["report_id"], "exact": predicted == expected,
                      "predicted_claim_count": len(predicted), "gold_claim_count": len(expected)})
     output = {"corpus": str(source.relative_to(ROOT)), "corpus_provenance": corpus["corpus_provenance"],
-        "model": os.environ["AGENT_TRACE_LLM_MODEL"], "temperature": 0,
+        "provider": provider, "model": model or "Codex CLI configured default; exact model not captured",
+        "temperature": 0 if provider == "openai-compatible" else None,
+        "temperature_setting": "0" if provider == "openai-compatible" else "Codex CLI default; temperature not directly configurable here",
         "exact_report_accuracy": wilson(exact, len(rows)), "claim_precision_micro": wilson(tp, predicted_total),
         "claim_recall_micro": wilson(tp, gold_total), "reports": rows}
     target = ROOT / "eval" / "llm-extractor-results.json"
     target.write_text(json.dumps(output, indent=2, sort_keys=True) + "\n", encoding="utf-8")
-    print(json.dumps({key: output[key] for key in ("model", "exact_report_accuracy", "claim_precision_micro", "claim_recall_micro")}, indent=2))
+    print(json.dumps({key: output[key] for key in ("provider", "model", "exact_report_accuracy", "claim_precision_micro", "claim_recall_micro")}, indent=2))
     return 0
 
 
